@@ -26,6 +26,39 @@
       "reviewed": "2026-09-20",
       "evolving": false
     },
+    "https://github.com/HuggingMath/theorem-os": {
+      "name": "TheoremOS",
+      "kind": "tool",
+      "methods": [
+        "multi-agent",
+        "evaluation"
+      ],
+      "zh": {
+        "problem": "让研究者追查 Lean 4 证明候选的来源，并检查它是否证明了原先约定的目标。",
+        "method": "将证明搜索、候选检查和最终验收拆开。可在同一题面上替换搜索调度等模块，并保存候选、诊断与验收记录。",
+        "evaluation": "软件预览版。公开的自然数加零示例用预设候选演示本地核验。Lean-Eval 对 Dimitrov 已知下界的形式化另有托管验收记录。"
+      },
+      "en": {
+        "problem": "Trace where a Lean 4 proof candidate came from and check that it proves the original target.",
+        "method": "Separate proof search, candidate checks and final acceptance. Researchers can change a component such as the scheduler while keeping the target fixed and retaining candidates, diagnostics and verdicts.",
+        "evaluation": "A software research preview. The public addition example demonstrates local verification with scripted candidates. A separate hosted Lean-Eval record covers the formalization of a known bound by Dimitrov."
+      },
+      "authors": [
+        "Zhenhao Liu",
+        "TheoremOS contributors"
+      ],
+      "sourceTitle": "TheoremOS for Lean 4 proof search and verification",
+      "sources": [
+        "https://github.com/HuggingMath/theorem-os/releases/tag/v0.1.0",
+        "https://github.com/HuggingMath/theorem-os/blob/df73e7cd87f04e861760a30eafb42bffc04abc0f/README_EN.md#1-replay-preset-local-lean-verification-in-5-commands-zero-api-keys",
+        "https://github.com/HuggingMath/theorem-os/blob/df73e7cd87f04e861760a30eafb42bffc04abc0f/CITATION.cff",
+        "https://github.com/HuggingMath/TheoremOS/tree/25bbcb830d32cd061d943cf504e6f1dbba53c36c/proof-kits/dimitrov",
+        "https://github.com/leanprover/lean-eval-submissions/issues/2143#issuecomment-6215093969"
+      ],
+      "basis": "project",
+      "reviewed": "2026-11-30",
+      "evolving": false
+    },
     "https://github.com/morluto/jacobian": {
       "name": "Jacobian",
       "kind": "tool",

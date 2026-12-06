@@ -4,6 +4,115 @@
   "repository": "https://github.com/zoedsy/awesome-science-agents",
   "papers": [
     {
+      "id": "p-44642b89db5f",
+      "title": "TheoremOS for Lean 4 proof search and verification",
+      "date": "2026-10",
+      "domain": "general",
+      "section": "Science General",
+      "links": {
+        "code": "https://github.com/HuggingMath/theorem-os",
+        "project": "https://theoremos.top/en/"
+      },
+      "name": "TheoremOS",
+      "kind": "tool",
+      "methods": [
+        "multi-agent",
+        "evaluation"
+      ],
+      "zh": {
+        "problem": "让研究者追查 Lean 4 证明候选的来源，并检查它是否证明了原先约定的目标。",
+        "method": "将证明搜索、候选检查和最终验收拆开。可在同一题面上替换搜索调度等模块，并保存候选、诊断与验收记录。",
+        "evaluation": "软件预览版。公开的自然数加零示例用预设候选演示本地核验。Lean-Eval 对 Dimitrov 已知下界的形式化另有托管验收记录。"
+      },
+      "en": {
+        "problem": "Trace where a Lean 4 proof candidate came from and check that it proves the original target.",
+        "method": "Separate proof search, candidate checks and final acceptance. Researchers can change a component such as the scheduler while keeping the target fixed and retaining candidates, diagnostics and verdicts.",
+        "evaluation": "A software research preview. The public addition example demonstrates local verification with scripted candidates. A separate hosted Lean-Eval record covers the formalization of a known bound by Dimitrov."
+      },
+      "authors": [
+        "Zhenhao Liu",
+        "TheoremOS contributors"
+      ],
+      "sourceTitle": "TheoremOS for Lean 4 proof search and verification",
+      "sources": [
+        "https://github.com/HuggingMath/theorem-os/releases/tag/v0.1.0",
+        "https://github.com/HuggingMath/theorem-os/blob/df73e7cd87f04e861760a30eafb42bffc04abc0f/README_EN.md#1-replay-preset-local-lean-verification-in-5-commands-zero-api-keys",
+        "https://github.com/HuggingMath/theorem-os/blob/df73e7cd87f04e861760a30eafb42bffc04abc0f/CITATION.cff",
+        "https://github.com/HuggingMath/TheoremOS/tree/25bbcb830d32cd061d943cf504e6f1dbba53c36c/proof-kits/dimitrov",
+        "https://github.com/leanprover/lean-eval-submissions/issues/2143#issuecomment-6215093969"
+      ],
+      "basis": "project",
+      "reviewed": "2026-11-30",
+      "evolving": false,
+      "reading": {
+        "institutions": [
+          "WestlakeNLP",
+          "Westlake University"
+        ],
+        "affiliationStatus": "verified",
+        "institutionSource": "https://github.com/HuggingMath/theorem-os/blob/df73e7cd87f04e861760a30eafb42bffc04abc0f/README_EN.md#about-westlakenlp",
+        "fullText": "https://github.com/HuggingMath/theorem-os/blob/df73e7cd87f04e861760a30eafb42bffc04abc0f/README_EN.md",
+        "takeaways": {
+          "zh": [
+            "本地回放使用预设证明，可以在免模型密钥的环境中观察 Lean 的拒绝、修复与验收。",
+            "复核证明时，将固定题面、候选文件与验收报告一并交给同行。"
+          ],
+          "en": [
+            "The local replay uses scripted candidates so readers can inspect rejection, repair and acceptance without a model key.",
+            "Share the frozen target, candidate file and verdict together when handing a proof to another reviewer."
+          ]
+        },
+        "figures": [
+          {
+            "label": "TheoremOS local Lean verification replay",
+            "source": "https://github.com/HuggingMath/theorem-os/blob/df73e7cd87f04e861760a30eafb42bffc04abc0f/README_EN.md#1-replay-preset-local-lean-verification-in-5-commands-zero-api-keys",
+            "images": [
+              "https://raw.githubusercontent.com/HuggingMath/theorem-os/df73e7cd87f04e861760a30eafb42bffc04abc0f/docs/assets/replay.png"
+            ],
+            "sizes": [
+              [
+                1100,
+                640
+              ]
+            ],
+            "zh": "项目截图中的 evaluated_passed 表示本地通过，official: false 表示这份结果不属于托管评测。",
+            "en": "In the project screenshot, evaluated_passed records local acceptance. The flag official: false identifies the check as a local run."
+          }
+        ],
+        "tables": [],
+        "guide": {
+          "zh": {
+            "context": "在协作证明一条 Lean 定理时，中间引理通过与原始定理通过是两项检查。TheoremOS 允许研究者保留搜索过程，并用独立步骤检查完整的原题。阅读时可从 Linux 命令行预设示例开始。",
+            "steps": [
+              "安装快速开始中指定的 Lean 版本，准备自然数加零示例。示例只使用标准库。",
+              "阅读两次候选的诊断。第一次对左右加零都尝试 rfl，Lean 拒绝左加零。第二次用 Nat.zero_add 修复左加零。",
+              "查看 result.json 和归档记录，确认独立验收的目标与原题一致。运行摘要记录是否调用了模型。"
+            ],
+            "evidence": [
+              "加零回放实际执行本地 Lean 检查。项目示例记录 evaluated_passed、modelInvoked: false 和 official: false。候选由示例事先提供。",
+              "Dimitrov 复核包提供固定的题面、候选和核验报告，Lean-Eval 的托管记录显示该题通过。这个案例复核的是已有数学下界的一份形式化。"
+            ],
+            "visual": "截图来自项目文档。先看最终状态，再看该结果来自哪种核验环境。",
+            "caveat": "实时模型运行需要相应凭据，托管实时工作台目前采用内测准入。这两个示例只支持对应核验结论，评估一般解题能力或协作收益需要另外设计对照。"
+          },
+          "en": {
+            "context": "A passing helper lemma and acceptance of the original Lean theorem require separate checks. TheoremOS keeps the search record and checks the complete target in a separate acceptance step. Start with the scripted Linux CLI example to see those checks.",
+            "steps": [
+              "Install the Lean version pinned by the quick start and prepare the natural-number addition example. It uses only the Lean standard library.",
+              "Read the diagnostics for the two candidates. The first tries rfl on both addition goals, and Lean rejects the left-zero goal. The second uses Nat.zero_add to repair it.",
+              "Inspect result.json and the run archive. Check the target of the independent acceptance step and whether the run summary records a model invocation."
+            ],
+            "evidence": [
+              "The addition replay executes local Lean checks with candidates supplied by the example. The project records evaluated_passed, modelInvoked: false and official: false.",
+              "The Dimitrov kit supplies a frozen target, a proof candidate and a verification report. The hosted Lean-Eval record reports a pass for that target, a formalization of an existing mathematical bound."
+            ],
+            "visual": "The screenshot comes from the project documentation. Read the final status together with the field identifying the kind of verification.",
+            "caveat": "Live model use requires credentials, and hosted live runs are in limited beta. Estimating general proving success or the effect of collaboration calls for a separate comparison."
+          }
+        }
+      }
+    },
+    {
       "id": "p-6321253f4e53",
       "title": "Jacobian: Composable mathematics for agent-driven research experiments",
       "date": "2026-07",

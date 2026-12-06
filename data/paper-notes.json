@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-09-20",
+  "reviewed": "2026-12-05",
   "entries": {
     "https://haoming-luo.github.io/agentfem/publications/agentfem-platform/": {
       "name": "AgentFEM",
@@ -3909,6 +3909,39 @@
       ],
       "basis": "paper",
       "reviewed": "2026-09-12",
+      "evolving": false
+    },
+    "https://github.com/HeshamFS/materials-simulation-skills": {
+      "name": "Materials Simulation Skills",
+      "kind": "tool",
+      "methods": [
+        "tools",
+        "simulation",
+        "evaluation"
+      ],
+      "zh": {
+        "problem": "帮助编程智能体在计算材料科学任务中检查数值稳定性、收敛性与验证条件，并给出可追溯的计算依据。",
+        "method": "将 24 项技能组织为按需读取的说明与可独立运行的 Python 脚本，覆盖数值方法、模拟工作流、HPC、验证和数据管理。智能体选择技能、传入参数并解释检查结果。",
+        "evaluation": "项目报告的 2026 年 10 月确定性评估覆盖 115 个案例、131 项可执行检查和 725 个断言。这些是脚本与测试框架的证据，尚未证明真实智能体使用技能后的科学回答质量提升。"
+      },
+      "en": {
+        "problem": "Help coding agents check numerical stability, convergence and validation conditions in computational materials science with traceable calculations.",
+        "method": "Package 24 skills as on-demand instructions and independently runnable Python scripts for numerical methods, simulation workflows, HPC, verification and data management. An agent selects a skill, supplies parameters and explains the checked result.",
+        "evaluation": "The project reports 115 cases, 131 executable checks and 725 assertions in its October 2026 deterministic evaluation. These assess scripts and the harness; improved scientific answers from live agents using the skills have not yet been established."
+      },
+      "authors": [
+        "Hesham Salama"
+      ],
+      "sourceTitle": "Materials Simulation Skills: Agent Skills for Computational Materials Science",
+      "sources": [
+        "https://github.com/HeshamFS/materials-simulation-skills/blob/07f2909b0198b57e9a58855975850d66511c10a5/README.md",
+        "https://github.com/HeshamFS/materials-simulation-skills/blob/07f2909b0198b57e9a58855975850d66511c10a5/docs/VALIDATION_SCOPE.md",
+        "https://github.com/HeshamFS/materials-simulation-skills/blob/07f2909b0198b57e9a58855975850d66511c10a5/docs/evaluations/2026-10-20.md",
+        "https://github.com/HeshamFS/materials-simulation-skills/blob/07f2909b0198b57e9a58855975850d66511c10a5/CITATION.cff",
+        "https://github.com/HeshamFS/materials-simulation-skills/commit/f210f91550eae2653257ec4ee8737bcfefb43f73"
+      ],
+      "basis": "project",
+      "reviewed": "2026-12-05",
       "evolving": false
     }
   }

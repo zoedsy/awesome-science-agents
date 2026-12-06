@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-09-20",
+  "reviewed": "2026-12-05",
   "entries": {
     "https://haoming-luo.github.io/agentfem/publications/agentfem-platform/": {
       "institutions": ["Xi'an Thermal Power Research Institute"],
@@ -30560,6 +30560,54 @@
           ],
           "visual": "Figure 7 considers how AI simulation may help or mislead research on new propositions. Table 1's three columns are different specifications: read the outcome and explanatory variables before interpreting signs. Significance does not establish causality or external validity.",
           "caveat": "Models may know classic experimental narratives and are sensitive to framing and version. Simulation can help generate and refine hypotheses, followed by validation with people or independent data."
+        }
+      }
+    },
+    "https://github.com/HeshamFS/materials-simulation-skills": {
+      "institutions": [],
+      "affiliationStatus": "not-stated",
+      "institutionSource": "https://github.com/HeshamFS/materials-simulation-skills/blob/07f2909b0198b57e9a58855975850d66511c10a5/CITATION.cff",
+      "fullText": "https://github.com/HeshamFS/materials-simulation-skills/blob/07f2909b0198b57e9a58855975850d66511c10a5/README.md",
+      "takeaways": {
+        "zh": [
+          "先核对离散格式、网格与单位，再解释脚本给出的稳定性或误差估计。",
+          "脚本可以独立复核；确定性检查通过并不等于真实智能体或外部材料求解器已经得到验证。"
+        ],
+        "en": [
+          "Check the discretization, grid and units before interpreting a stability or error estimate.",
+          "Scripts can be checked independently; passing deterministic checks does not validate a live agent or an external materials solver."
+        ]
+      },
+      "figures": [],
+      "tables": [],
+      "guide": {
+        "zh": {
+          "context": "在准备材料模拟时，研究者常需要判断时间步长是否满足稳定性条件，或检查网格细化结果能否支持误差估计。本项目把这些检查组织为智能体可读取的技能及可复核的脚本；它本身不是材料求解器。",
+          "steps": [
+            "从技能目录选择与当前数值问题对应的检查，阅读输入单位、离散格式和适用假设。",
+            "向脚本提供真实参数并保留结构化输出。README 的对流示例使用速度 2.0 m/s、网格间距 0.01 和时间步长 0.001，得到 CFL 数 0.2。",
+            "将脚本结果与模型条件逐项对照，必要时独立运行脚本，再安排模型特定的守恒、收敛和基准验证。"
+          ],
+          "evidence": [
+            "固定版本的评估报告记载全部 24 项技能通过了 115 个案例、131 项可执行检查和 725 个断言；此次评估直接执行脚本检查，未测量真实智能体的技能触发或工具选择。",
+            "验证范围文档区分了稳定性条件、观测收敛阶和物理有效性。例如一个网格三元组只提供一次阶数估计，检查通过比例也不能解释为物理正确性的概率。"
+          ],
+          "visual": "本条目未选用图片或结果表。可对照 README 的参数与结构化输出示例，并阅读评估报告中各新增案例检查的具体证据。",
+          "caveat": "现有评估没有证明相对不使用技能的真实智能体收益，也未验证所有外部求解器、材料模型或 HPC 环境。应保留数值假设，并针对具体模拟另做验证。"
+        },
+        "en": {
+          "context": "When preparing a materials simulation, a researcher may need to check timestep stability or whether mesh-refinement observations support an error estimate. This project packages such checks as agent-readable skills and reproducible scripts; it is not itself a materials solver.",
+          "steps": [
+            "Choose the check matching the numerical problem and read its units, discretization and input assumptions.",
+            "Supply the actual parameters and retain the structured output. The README advection example uses velocity 2.0 m/s, spacing 0.01 and timestep 0.001 to obtain a CFL number of 0.2.",
+            "Compare the output with the model assumptions, rerun the script independently when needed, and arrange model-specific conservation, convergence and benchmark checks."
+          ],
+          "evidence": [
+            "The pinned evaluation report records all 24 skills passing 115 cases, 131 executable checks and 725 assertions. That run executes script checks directly and does not measure live-agent skill triggering or tool selection.",
+            "The validation-scope document separates stability conditions, observed convergence order and physical validity. For example, one grid triplet gives one order estimate, and a check-pass fraction is not a probability of physical correctness."
+          ],
+          "visual": "No figure or results table is selected for this entry. Compare the README parameters with its structured-output example, then inspect the evaluation report for the evidence checked by each new case.",
+          "caveat": "The current checks do not establish live-agent uplift over a no-skill baseline or validate every external solver, materials model or HPC environment. Preserve numerical assumptions and validate the particular simulation separately."
         }
       }
     }

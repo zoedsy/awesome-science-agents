@@ -165,6 +165,8 @@ See the [reading guide](docs/self-evolving-science.md) for mechanisms, scientifi
 
 [2025-12] ![Multi-Agent](https://img.shields.io/badge/Multi--Agent-1f6feb) ![Materials](https://img.shields.io/badge/Materials-2da44e) "Hierarchical Multi-agent Large Language Model Reasoning for Autonomous Functional Materials Discovery." arXiv 2025. [paper](https://arxiv.org/abs/2512.13930)
 
+[2025-12] ![Materials](https://img.shields.io/badge/Materials-2da44e) ![Simulation](https://img.shields.io/badge/Simulation-2da44e) ![LLM-Tool](https://img.shields.io/badge/LLM--Tool-1f6feb) "Materials Simulation Skills: Agent Skills for Computational Materials Science." Hesham Salama. Open-source release 2025. [code](https://github.com/HeshamFS/materials-simulation-skills)
+
 [2025-08] ![LLM-Tool](https://img.shields.io/badge/LLM--Tool-1f6feb) "SciToolAgent: A knowledge-graph-driven scientific agent for multitool integration." Nature Computational Science 2025. [paper](https://www.nature.com/articles/s43588-025-00849-y)
 
 [2025-06] ![LLM-Tool](https://img.shields.io/badge/LLM--Tool-1f6feb) ![Chemistry](https://img.shields.io/badge/Chemistry-2da44e) ![Materials](https://img.shields.io/badge/Materials-2da44e) "CheMatAgent: Enhancing LLMs for Chemistry and Materials Science through Tree-Search Based Tool Learning." arXiv 2025. [paper](https://arxiv.org/abs/2506.07551) | [code](https://github.com/AI4Chem/ChemistryAgent)

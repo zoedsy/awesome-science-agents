@@ -88,12 +88,13 @@ If the primary URL itself changes, its permalink changes too.
   Twelve PDF-only figures and tables are cropped locally, with provenance recorded in
   `docs/assets/paper-figures/README.md`. Tables retain original numerical values
   and labels, omitting bibliographic citation markers.
-- All 102 entries include complete Chinese and English reading guides. These
+- All 104 entries include complete Chinese and English reading guides. These
   expand on the brief catalog summaries; numerical claims retain their evaluation
   setting and original-source links. The September 2026 reading edition includes figures for 99 entries, selected
   tables for 48, and identified institutions or project teams for 100. Jacobian and
   ResearchClawBench have no selected figures; MARS currently
   links to its original publication because a usable figure was not retrieved.
+  Materials Simulation Skills has no selected figures or explicitly stated institution in its checked sources.
   Jacobian and the four-attempt case study do not explicitly list institutions in
   the checked sources. The autonomous-research survey and MARS have partial
   institution coverage, labelled in the reader.

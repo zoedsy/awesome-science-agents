@@ -127,6 +127,8 @@ See the [reading guide](docs/self-evolving-science.md) for mechanisms, scientifi
 
 📊 Datasets, leaderboards, and evaluation frameworks.
 
+[2026-12] ![LLM-Tool](https://img.shields.io/badge/LLM--Tool-1f6feb) ![Framework](https://img.shields.io/badge/Framework-1f6feb) "Epistemic Verify (`academic-sota-falsifier-viral-engine`): Deterministic Z3 Metamorphic Eval-Harness Auditor, Exact GRIM/GRIMMER & GPU Roofline Verifier, and Zero-Dependency MCP Server." [code](https://github.com/pjrpjr/academic-sota-falsifier-viral-engine) | [website](https://pjrpjr.github.io/epistemic-clearing-desk/#precheck)
+
 [2026-08] ![Benchmark](https://img.shields.io/badge/Benchmark-1f6feb) "AI4AI-Bench: Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement." Yizhe Chi et al. arXiv 2026. [paper](https://arxiv.org/abs/2608.20318)
 
 [2026-03] ![Benchmark](https://img.shields.io/badge/Benchmark-1f6feb) "ResearchClawBench" (code-only release). [code](https://github.com/InternScience/ResearchClawBench) | [website](https://internscience.github.io/ResearchClawBench-Home/)

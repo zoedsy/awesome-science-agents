@@ -6,9 +6,6 @@ message: >-
 type: software
 title: "Awesome-Science-Agents: Science Agent Atlas"
 authors:
-  - family-names: Du
-    given-names: Shiyi
-    website: https://github.com/zoedsy
   - name: Awesome-Science-Agents contributors
     website: https://github.com/zoedsy/awesome-science-agents/graphs/contributors
 abstract: >-

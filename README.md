@@ -297,8 +297,8 @@ Contributions are very welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) b
 If this collection or the Science Agent Atlas supports your research, please cite the repository:
 
 ```bibtex
-@misc{du2024awesome_science_agents,
-  author = {Du, Shiyi and {Awesome-Science-Agents contributors}},
+@misc{awesome_science_agents2024,
+  author = {{Awesome-Science-Agents contributors}},
   title = {{Awesome-Science-Agents: Science Agent Atlas}},
   year = {2024},
   url = {https://github.com/zoedsy/awesome-science-agents},

@@ -40,6 +40,7 @@ We're continually improving and expanding this collection. To add a paper, pleas
 - 👥 [Social Science & Simulation](#social-science--simulation)
 - [Tag legend](#tag-legend)
 - [Contributing](#contributing)
+- [Citation](#citation)
 - [Reusing this template](#reusing-this-template)
 - [License](#license)
 
@@ -292,6 +293,24 @@ See the [reading guide](docs/self-evolving-science.md) for mechanisms, scientifi
 ## Contributing
 
 Contributions are very welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR. For paper suggestions you can also open an [issue](https://github.com/zoedsy/awesome-science-agents/issues/new/choose) using the **Paper Submission** template.
+
+## Citation
+
+If this collection or the Science Agent Atlas supports your research, please cite the repository:
+
+```bibtex
+@misc{awesome_science_agents2024,
+  author = {{Awesome-Science-Agents contributors}},
+  title = {{Awesome-Science-Agents: Science Agent Atlas}},
+  year = {2024},
+  url = {https://github.com/zoedsy/awesome-science-agents},
+  note = {Continuously updated collection and interactive atlas of AI agents for scientific discovery}
+}
+```
+
+The year refers to the collection's first public release in November 2024. For reproducibility, include the commit hash or release tag and access date for the version you used. Machine-readable metadata is available in [CITATION.cff](CITATION.cff), which also enables GitHub's **Cite this repository** button.
+
+Please cite the original papers and software separately when using their ideas, results, or implementations. Citation of this collection is appreciated and optional; the [licensing terms](LICENSE) are unchanged.
 
 ## Reusing this template
 

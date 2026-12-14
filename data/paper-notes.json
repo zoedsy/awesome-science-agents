@@ -1,6 +1,40 @@
 {
-  "reviewed": "2026-12-05",
+  "reviewed": "2026-12-14",
   "entries": {
+    "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine": {
+      "name": "Epistemic Verify",
+      "kind": "tool",
+      "methods": [
+        "evaluation",
+        "tools"
+      ],
+      "zh": {
+        "problem": "为科研智能体提供论文汇总统计、模型吞吐量声明和 Python 评测代码的初步一致性检查，帮助定位需要人工复核的输入与假设。",
+        "method": "通过 stdio MCP 暴露统计一致性、HBM 带宽估算、McNemar 检验、Python AST 扫描和文本统计提取共 5 个工具。仓库另有需要可选 Z3 依赖的特定变换验证函数。",
+        "evaluation": "本次收录复核通过了覆盖全部 5 个工具的 MCP 冒烟测试；完整测试套件因缺少 private_alpha_vault 模块而无法运行完毕。现有证据未建立真实智能体收益或检测准确率。"
+      },
+      "en": {
+        "problem": "Give scientific agents initial consistency checks for reported summary statistics, model-throughput claims and Python evaluation code, highlighting inputs and assumptions for human review.",
+        "method": "Expose five stdio MCP tools for statistical consistency, HBM bandwidth estimates, McNemar testing, Python AST scanning and text-statistics extraction. Separate functions verify specific transformations using the optional Z3 dependency.",
+        "evaluation": "The catalog review passed the MCP smoke test covering all five tools; the full test suite could not complete because private_alpha_vault is missing. The available evidence does not establish live-agent benefits or detection accuracy."
+      },
+      "authors": [
+        "pjrpjr"
+      ],
+      "sourceTitle": "Epistemic Verify (epistemic-verify-mcp)",
+      "sources": [
+        "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine/blob/ab1213c5698a9868cc762d8ac5e529077685988d/README.md",
+        "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine/blob/ab1213c5698a9868cc762d8ac5e529077685988d/pyproject.toml",
+        "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine/blob/ab1213c5698a9868cc762d8ac5e529077685988d/epistemic_verify_mcp.py",
+        "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine/blob/ab1213c5698a9868cc762d8ac5e529077685988d/blade_guillotine/stat_physics_forensics.py",
+        "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine/blob/ab1213c5698a9868cc762d8ac5e529077685988d/blade_guillotine/metamorphic_z3_twins.py",
+        "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine/blob/ab1213c5698a9868cc762d8ac5e529077685988d/tests/test_mcp_server.py",
+        "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine/blob/ab1213c5698a9868cc762d8ac5e529077685988d/tests/test_four_blades.py"
+      ],
+      "basis": "project",
+      "reviewed": "2026-12-14",
+      "evolving": false
+    },
     "https://haoming-luo.github.io/agentfem/publications/agentfem-platform/": {
       "name": "AgentFEM",
       "kind": "tool",

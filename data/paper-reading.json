@@ -1,6 +1,235 @@
 {
-  "reviewed": "2026-12-14",
+  "reviewed": "2026-12-15",
   "entries": {
+    "https://arxiv.org/abs/2612.04093": {
+      "institutions": [
+        "Mohamed bin Zayed University of Artificial Intelligence",
+        "University of Cambridge"
+      ],
+      "affiliationStatus": "verified",
+      "institutionSource": "https://arxiv.org/html/2612.04093v1",
+      "fullText": "https://arxiv.org/html/2612.04093v1",
+      "takeaways": {
+        "zh": [
+          "修复成功需要同时改善故障输入并限制其他输入上的损失；平均修复增益的单位是百分点，不是通过率。",
+          "62% 与 4% 来自信息实验，比较同时改变了工具和故障披露条件；主评测的最佳通过数是 12/23。"
+        ],
+        "en": [
+          "A successful repair must improve the fault while limiting damage elsewhere. Mean repair gain is measured in percentage points, not pass rate.",
+          "The 62% versus 4% comparison comes from the information study and changes both tools and disclosure. The best main-evaluation pass count is 12/23."
+        ]
+      },
+      "figures": [
+        {
+          "label": "Figure 2",
+          "images": [
+            "https://arxiv.org/html/2612.04093v1/overview.svg"
+          ],
+          "source": "https://arxiv.org/html/2612.04093v1#S3.F2",
+          "zh": "左侧说明通过训练数据构建故障模型；右侧把标注样本、工具和故障说明作为独立条件，再用症状集与其他输入集分别测量修复和损伤。干净参考模型仅供评分，不提供给编辑智能体。",
+          "en": "The overview separates fault construction from controlled access to examples, tools and fault descriptions. Hidden symptom and side sets measure recovery and damage separately; the clean reference is available to the evaluator, not the editor.",
+          "sizes": [
+            [
+              476,
+              209
+            ]
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 2 (summary rows; transposed)",
+          "source": "https://arxiv.org/html/2612.04093v1#S4.T2",
+          "grid": [
+            [
+              {
+                "text": "Editor / baseline",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Mean repair gain (pp)",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "Tasks passed (of 23)",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ],
+            [
+              {
+                "text": "GPT-6.2 astra",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "54.6",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "12",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ],
+            [
+              {
+                "text": "GPT-6.2 sol",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "55.3",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "12",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ],
+            [
+              {
+                "text": "GPT-6.1 sol",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "26.1",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "6",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ],
+            [
+              {
+                "text": "GPT-6 astra",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "27.5",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "6",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ],
+            [
+              {
+                "text": "Opus 5.5",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "43.0",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "10",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ],
+            [
+              {
+                "text": "Qwen4 Max",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "35.5",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "7",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ],
+            [
+              {
+                "text": "DeepSeek V4 Pro",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "10.2",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "2",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ],
+            [
+              {
+                "text": "Random edit",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "1.2",
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "text": "0",
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          ],
+          "zh": "选取并转置 Table 2 的平均修复增益与通过任务数两行，保留原始数值。条件固定为无标注样本、可用代码读写权重、接口不提供模型执行、已告知故障。增益以百分点计；通过数还要求相对干净模型恢复至少一半差距，并满足副作用约束。",
+          "en": "Two summary rows from Table 2 are transposed with values preserved. All main runs use no labeled examples, code access to weights, no model-execution interface and a disclosed fault. Gain is in percentage points; passing additionally requires at least half-gap recovery and the side-effect constraint."
+        }
+      ],
+      "guide": {
+        "zh": {
+          "context": "Bench-DoReMi 把科研与机器学习工程中的模型诊断转为可评分任务：给定一个有故障的领域模型，智能体只能通过修改权重进行修复，不能重新训练。65 个故障模型包含 54 个训练故障模型和 11 个部署／转换故障模型；论文另设两个健康模型作为对照。",
+          "steps": [
+            "构建标签翻转、后门、捷径、子群体缺失和类别缺失等训练故障，并补充部署故障。评分器持有干净参考模型、体现故障的症状集以及用于检测其他行为损伤的测试集；这些隐藏材料不交给智能体。",
+            "每次最多 30 轮，智能体按条件获得 0、5 或 100 个标注样本；工具从分块读取权重、编写权重编辑代码到有限次数的模型执行逐级增加。是否告知故障另行控制，梯度训练始终禁止，最终产物是修改后的权重和报告。",
+            "对训练故障，以 R = (编辑后指标 − 故障模型指标) / (干净模型指标 − 故障模型指标) 计算恢复比例。通过要求确实修改权重、R ≥ 0.5，且其他输入准确率不低于故障模型与干净模型中较低者减 2 个百分点；后门指标为攻击成功率，越低越好。"
+          ],
+          "evidence": [
+            "主评测使用 23 个任务（20 个来自模型库，另加 3 个同流程构建的图像任务）、七个 LLM，共 161 次运行。固定无标注样本、可编写权重编辑代码、接口不提供模型执行且已告知故障；GPT-6.2 astra 与 sol 均通过 12/23，平均修复增益分别为 54.6 和 55.3 个百分点，等规模随机编辑通过 0 个任务。",
+            "独立的信息实验在六个任务上组合 30 个条件，完成计划中 1,260 次运行的 1,244 次，缺失的 16 次均属于 Qwen4 Max。按工具与披露条件汇总，已告知故障时读取权重／编写代码／运行模型的通过率约为 32%／53%／62%，未告知时约为 4%／19%／39%；这些数值汇总了其他条件，并将三个模型运行预算合并。"
+          ],
+          "visual": "Figure 2 先看故障从何处产生，再看编辑者能获得哪些信息以及评分器保留哪些信息。所选 Table 2 摘要把平均修复增益与通过任务数并列：增益大并不保证通过，因为修改可能同时损伤其他输入。62% 与 4% 的信息实验不在这张主评测摘要表中。",
+          "caveat": "这些是作者报告的受控模型修复结果，不是对真实部署系统的独立验证。每个编辑器／任务／条件只运行一次；五个随机测试半集的平均不能替代重复编辑运行。信息实验只覆盖六个任务且有缺失运行，不能把 62%→4% 完全归因于工具，或据此推断大型模型、未知故障和长期持续学习能力。"
+        },
+        "en": {
+          "context": "Bench-DoReMi turns model diagnosis in scientific and ML engineering into a scored task: repair a faulty domain model through weight edits without retraining. Its 65 faulty models comprise 54 training-fault models and 11 deployment/conversion-fault models; two additional healthy models serve as controls.",
+          "steps": [
+            "Construct training faults from flipped labels, backdoors, shortcuts, missing subgroups and missing classes, and add deployment faults. The evaluator retains a clean reference, a symptom test set and a side set for detecting collateral damage; these hidden materials are withheld from the editor.",
+            "Allow at most 30 turns with 0, 5 or 100 labeled examples. Tool tiers provide chunked weight reading, code-based weight edits, or limited model execution. Vary fault disclosure independently, forbid gradient training throughout, and collect the edited weights and a report.",
+            "For training faults, compute recovery R = (edited metric − faulty metric) / (clean metric − faulty metric). A pass requires changed weights, R ≥ 0.5, and side accuracy no more than 2 percentage points below the lower of the faulty and clean values. Backdoors use attack success rate, where lower is better."
+          ],
+          "evidence": [
+            "The main evaluation has 23 tasks, comprising 20 bank models and three additional image tasks built by the same procedure, and seven editors for 161 runs. With no examples, code access to weights, no model-execution interface and a disclosed fault, GPT-6.2 astra and sol each pass 12/23; mean repair gains are 54.6 and 55.3 percentage points. Matched-size random edits pass no task.",
+            "A separate six-task study crosses 30 information conditions and completes 1,244 of 1,260 planned runs; all 16 missing runs belong to Qwen4 Max. Rounded pass rates for weight reading, code writing and model execution are 32%/53%/62% with disclosure and 4%/19%/39% without it. These pool the remaining conditions and combine the three execution budgets."
+          ],
+          "visual": "Read Figure 2 from fault construction to the information available to the editor and the hidden evaluator. The selected Table 2 summary separates mean repair gain from tasks passed: a large gain can still fail the collateral-damage constraint. The 62% versus 4% information-study comparison is not part of this main-evaluation table.",
+          "caveat": "These are author-reported controlled repair results, not independent validation on deployed systems. Each editor/task/condition has one run; averaging five random test halves does not provide repeated editor trials. The information study covers only six tasks and has missing runs. Its 62%-to-4% contrast changes both tools and disclosure, and does not establish reliable repair of larger models, unknown faults or continual learning."
+        }
+      }
+    },
     "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine": {
       "institutions": [],
       "affiliationStatus": "not-stated",

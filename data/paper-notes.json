@@ -1,6 +1,41 @@
 {
-  "reviewed": "2026-12-14",
+  "reviewed": "2026-12-15",
   "entries": {
+    "https://arxiv.org/abs/2612.04093": {
+      "name": "Bench-DoReMi",
+      "kind": "benchmark",
+      "methods": [
+        "evaluation",
+        "tools"
+      ],
+      "zh": {
+        "problem": "当训练数据、工具和故障说明不完整时，LLM 智能体能否直接修改领域模型的权重，修复特定错误并保留其他行为？",
+        "method": "构建涵盖七个领域、图像／文本／表格三种模态的 65 个故障模型；在禁止梯度训练的沙箱中，分别控制标注样本、权重编辑与模型执行工具、故障披露程度，用隐藏测试集评价修复和副作用。",
+        "evaluation": "七个 LLM 在 23 个主评测任务上完成 161 次运行；GPT-6.2 astra 和 sol 各通过 12 个任务。另一个六任务、30 条件的信息实验完成 1,244 次运行：已告知故障且可运行模型时通过率约 62%，未告知故障且只能读取权重时约 4%；这些汇总率不能当作主评测成绩。"
+      },
+      "en": {
+        "problem": "Can LLM agents repair a domain model by editing its weights while preserving other behavior when data, tools and fault descriptions are incomplete?",
+        "method": "The benchmark contains 65 faulty models across seven domains and image, text and tabular modalities. A sandbox forbids gradient training and varies labeled examples, weight-editing and model-execution tools, and fault disclosure; hidden tests measure recovery and collateral damage.",
+        "evaluation": "Seven LLMs complete 161 runs on 23 main tasks; GPT-6.2 astra and sol each pass 12 tasks. A separate six-task, 30-condition information study completes 1,244 runs: pooled pass rates are about 62% with disclosure and model execution versus 4% with no disclosure and weight-reading only. These are not main-evaluation scores."
+      },
+      "authors": [
+        "Lang Gao",
+        "Shangxuan Chen",
+        "Jinghui Zhang",
+        "Chenxi Wang",
+        "Xiuying Chen"
+      ],
+      "sourceTitle": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
+      "sources": [
+        "https://arxiv.org/abs/2612.04093",
+        "https://arxiv.org/html/2612.04093v1",
+        "https://github.com/HeartyHaven/Bench-DoReMi/blob/0b75227081be9fbfdedc5e735087202572962018/README.md",
+        "https://github.com/HeartyHaven/Bench-DoReMi/blob/0b75227081be9fbfdedc5e735087202572962018/docs/protocol.md"
+      ],
+      "basis": "paper",
+      "reviewed": "2026-12-15",
+      "evolving": false
+    },
     "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine": {
       "name": "Epistemic Verify",
       "kind": "tool",

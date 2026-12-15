@@ -158,22 +158,31 @@ def build(readme, editorial, reading):
 
 
 def main():
+    from static_site import render_site, sync_outputs
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true', help='fail if the committed snapshot is stale')
     args = parser.parse_args()
     editorial = json.loads((ROOT / 'data/paper-notes.json').read_text())
     reading = json.loads((ROOT / 'data/paper-reading.json').read_text())
     payload = build((ROOT / 'README.md').read_text(), editorial, reading)
+    config = json.loads((ROOT / 'data/site.json').read_text())
+    topics = json.loads((ROOT / 'data/topics.json').read_text())
+    outputs = render_site(payload, topics, config, (ROOT / 'scripts/templates/atlas.html').read_text())
     rendered = json.dumps(payload, ensure_ascii=False, indent=2) + '\n'
     target = ROOT / 'docs/data/papers.json'
     if args.check:
         if not target.exists() or target.read_text() != rendered:
             raise SystemExit('Dashboard data is stale. Run python3 scripts/build_dashboard.py')
+        sync_outputs(ROOT / 'docs', outputs, check=True)
         print(f'Dashboard is current: {len(payload["papers"])} bilingual entries')
+        print(f'Static site is current: {len(outputs) - 1} HTML pages and sitemap')
     else:
         target.parent.mkdir(exist_ok=True)
         target.write_text(rendered)
+        sync_outputs(ROOT / 'docs', outputs)
         print(f'Built {target.relative_to(ROOT)}: {len(payload["papers"])} bilingual entries')
+        print(f'Built {len(outputs) - 1} static HTML pages and sitemap')
 
 
 if __name__ == '__main__':

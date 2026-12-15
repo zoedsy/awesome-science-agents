@@ -13,6 +13,12 @@ figures, selected result tables, and quick takeaways accompany each guide.
 Search, discipline, mechanism, code-link,
 topic, and month filters work together. Links preserve the current view and paper.
 
+The **[English reading library](https://zoedsy.github.io/awesome-science-agents/en/)**
+and **[中文导读目录](https://zoedsy.github.io/awesome-science-agents/zh/)** provide
+complete HTML pages for every guide, plus three bilingual research topics.
+These pages work without JavaScript. Atlas cards also have ordinary links to the
+standalone guide; a normal click continues to open the interactive reader.
+
 ## Run locally
 
 The committed site requires only a static HTTP server. It has no runtime packages,
@@ -36,6 +42,11 @@ provenance keyed by each entry's primary paper URL (or code URL for software).
 and takeaways, figure explanations, image URLs, and selected table values under
 the same keys.
 `docs/data/papers.json` is the generated, committed snapshot served by the website.
+`scripts/static_site.py` renders that same data into `docs/en/` and `docs/zh/`;
+`data/topics.json` supplies the bilingual topic comparisons, questions and sources.
+`data/site.json` defines the canonical Pages URL and collective publisher.
+The interactive homepage template is `scripts/templates/atlas.html`.
+Do not edit generated HTML, the sitemap or `.generated-pages.json` by hand.
 
 1. Add or update the dated README entry.
 2. Add the corresponding record in `data/paper-notes.json`, including Chinese and
@@ -52,7 +63,8 @@ the same keys.
    surveys, software and qualitative studies do not all report experiments.
    Cross-check specific claims against the linked source version; say when only
    an abstract or official summary is available. Do not invent missing results.
-4. Run `python3 scripts/build_dashboard.py` and commit both note files and snapshot.
+4. Run `npm run build` and commit source notes, the data snapshot, generated HTML,
+   `docs/sitemap.xml` and `docs/.generated-pages.json` together.
 5. Run `npm test` with Node.js 20+ and Python 3.9+; no `npm install` is needed.
 
 The build fails on missing or stale notes, unsupported sections, invalid links,
@@ -61,6 +73,13 @@ local figure assets, or incomplete translations. Run
 `python3 scripts/build_dashboard.py --check` to detect drift without writing files.
 Paper IDs derive from primary URLs, so changing list order does not break links.
 If the primary URL itself changes, its permalink changes too.
+
+Topic rows reference stable paper IDs from the generated catalog. Keep both
+languages complete, cite primary sources, and update the topic's `reviewed` date
+when its evidence is rechecked. Guides retain their original source-review dates;
+the site's initial publication date does not imply a new review of every paper.
+The generator removes obsolete pages it previously generated and preserves
+unmanaged files. CI rejects missing, changed or obsolete generated pages.
 
 ## Read the visualization
 
@@ -111,6 +130,16 @@ To enable the same setup in a fork, choose **Settings → Pages → Deploy from 
 branch → main → /docs**. Relative asset URLs support the project subpath, and
 `.nojekyll` keeps the site static without a custom build workflow. Update the
 README and repository Website links to the fork's own Pages address.
+Set `baseUrl` and `repository` in `data/site.json` before rebuilding a fork so
+canonical URLs, language alternatives, structured data and sitemap URLs point
+to the new site. The sitemap contains complete canonical pages, not app filters
+or modal query URLs. Each translated page links to its language counterpart.
+
+The public [sitemap](https://zoedsy.github.io/awesome-science-agents/sitemap.xml)
+is linked from the homepage metadata and guide footers. Crawler access policies
+for a GitHub Pages project belong to the domain-root `robots.txt`, outside this
+repository's project path. Publishing crawlable pages does not guarantee search
+engine indexing or placement in AI search answers.
 
 ## Verification
 
@@ -126,3 +155,9 @@ fallbacks, source links, figure crops, long author/affiliation lists, table scro
 keyboard section navigation, and language switching while a paper is open.
 Check the method steps, evidence paragraphs and limitations in both languages,
 including mobile line wrapping and navigation to the longer sections.
+
+Static-page tests check complete guide text without executable JavaScript,
+all local links and fragments under the project prefix, canonical and reciprocal
+language links, JSON-LD attribution, sitemap coverage, escaping of editorial text,
+fork URLs, and safe removal of obsolete generated pages. The **Site checks**
+workflow runs these together with existing atlas tests on every PR and main push.

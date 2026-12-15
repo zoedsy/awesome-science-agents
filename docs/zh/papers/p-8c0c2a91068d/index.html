@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#126c54">
+<title>LLMatDesign：方法、证据与局限 | Science Agent Atlas</title>
+<meta name="description" content="在数据有限时，如何按用户目标修改材料？">
+<link rel="canonical" href="https://zoedsy.github.io/awesome-science-agents/zh/papers/p-8c0c2a91068d/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="LLMatDesign：方法、证据与局限">
+<meta property="og:description" content="在数据有限时，如何按用户目标修改材料？">
+<meta property="og:url" content="https://zoedsy.github.io/awesome-science-agents/zh/papers/p-8c0c2a91068d/">
+<meta property="og:site_name" content="Science Agent Atlas">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://zoedsy.github.io/awesome-science-agents/assets/atlas-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LLMatDesign：方法、证据与局限">
+<meta name="twitter:description" content="在数据有限时，如何按用户目标修改材料？">
+<meta name="twitter:image" content="https://zoedsy.github.io/awesome-science-agents/assets/atlas-preview.png">
+<link rel="alternate" hreflang="en" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-8c0c2a91068d/">
+<link rel="alternate" hreflang="zh" href="https://zoedsy.github.io/awesome-science-agents/zh/papers/p-8c0c2a91068d/">
+<link rel="alternate" hreflang="x-default" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-8c0c2a91068d/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://zoedsy.github.io/awesome-science-agents/#contributors", "name": "Awesome-Science-Agents contributors", "url": "https://github.com/zoedsy/awesome-science-agents"}, {"@type": "WebSite", "@id": "https://zoedsy.github.io/awesome-science-agents/#website", "name": "Science Agent Atlas", "url": "https://zoedsy.github.io/awesome-science-agents/", "inLanguage": ["en", "zh"], "publisher": {"@id": "https://zoedsy.github.io/awesome-science-agents/#contributors"}}, {"@type": "Article", "@id": "https://zoedsy.github.io/awesome-science-agents/zh/papers/p-8c0c2a91068d/#page", "url": "https://zoedsy.github.io/awesome-science-agents/zh/papers/p-8c0c2a91068d/", "name": "LLMatDesign：方法、证据与局限", "description": "在数据有限时，如何按用户目标修改材料？", "inLanguage": "zh-CN", "dateModified": "2026-12-15", "isPartOf": {"@id": "https://zoedsy.github.io/awesome-science-agents/#website"}, "publisher": {"@id": "https://zoedsy.github.io/awesome-science-agents/#contributors"}, "headline": "LLMatDesign：方法、证据与局限", "author": {"@id": "https://zoedsy.github.io/awesome-science-agents/#contributors"}, "datePublished": "2026-12-15", "mainEntityOfPage": "https://zoedsy.github.io/awesome-science-agents/zh/papers/p-8c0c2a91068d/", "citation": ["https://arxiv.org/html/2406.13163v1", "https://arxiv.org/abs/2406.13163", "https://arxiv.org/html/2406.13163"]}]}</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/guide.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳至正文</a>
+<header class="site-header"><a class="brand" href="../../../">SCIENCE AGENT <strong>ATLAS</strong></a><nav aria-label="Navigation"><a href="../../">完整导读目录</a> <a href="../../../?lang=zh">交互图谱</a> <a href="https://github.com/zoedsy/awesome-science-agents">GitHub</a></nav><nav class="languages" aria-label="Language"><a href="../../../en/papers/p-8c0c2a91068d/" lang="en" hreflang="en">EN</a> <a href="./" lang="zh" hreflang="zh" aria-current="page">中文</a></nav></header>
+<main id="main"><article><header class="page-hero"><p class="eyebrow">论文与工具导读</p><h1>LLMatDesign</h1><p class="subtitle">LLMatDesign: Autonomous Materials Discovery with Large Language Models</p><p class="meta">文库标注月份: 2024-06 · 资料核对: <time datetime="2026-09-12">2026-09-12</time></p><p class="source-links"><a href="https://arxiv.org/abs/2406.13163">原始来源</a></p></header><div class="lead"><p>在数据有限时，如何按用户目标修改材料？</p></div><section id="takeaways"><h2>关键要点</h2><ul><li>自然语言指导材料搜索的效果，取决于性质预测工具和反馈是否可靠。</li></ul></section><section id="overview"><h2>方法概览</h2><p>用语言模型解释指令、提出材料修改、调用工具评价，并反思此前决策。</p><p>在多个计算材料设计任务中测试；验证范围主要是计算模拟。</p></section><section id="context"><h2>具体研究场景</h2><p>LLMatDesign 根据用户指定的目标性质修改起始材料，适合材料数据不多、希望理解每次改动理由的计算探索。它不从头训练一个覆盖整个化学空间的生成模型，而让 LLM 与性质工具交替工作。</p></section><section id="steps"><h2>方法与分析过程</h2><ol><li>接收起始组成和目标值；若未给结构，则检索 Materials Project，按文中规则选择结构作为起点。</li><li>在添加、删除、替代和交换四类操作中选择一次组成/结构修改，用机器学习工具弛豫结构并预测新性质。</li><li>把结果与目标比较，反思上次修改并继续迭代；记录历史的版本与不使用历史的版本可用来检查经验反馈的作用。</li></ol></section><section id="evidence"><h2>依据、结果与解读</h2><p>一个具体任务是把带隙调整到 1.4 eV，作为光伏设计的示例；另有形成能相关目标。带隙最优不是一味增大，而是接近指定值。</p><p>带隙任务中，GPT-4o 使用历史时平均约 10.8 次修改、最终带隙 1.39 eV；不使用历史为 26.6 次、1.59 eV；随机修改为 27.4 次、1.06 eV。这些是计算预测环境内的平均结果，不能当成合成后的测量值。</p></section><section id="visual"><h2>图表导读</h2><p>Figure 1 每轮都经历修改、弛豫、预测和反思。重点看哪些信息返回下一轮：如果只有当前性质而没有改动历史，系统可能反复尝试同类操作。结果应同时比较距目标的偏差与所需修改次数。</p></section><section id="figures"><h2>原文图像选读</h2><p>图像与表格版权归原作者或出版方；下方说明为编辑解读。</p><figure><a href="https://arxiv.org/html/2406.13163v1/figure1-new.png"><img src="https://arxiv.org/html/2406.13163v1/figure1-new.png" width="2046" height="1042" loading="lazy" decoding="async" referrerpolicy="no-referrer" alt="LLMatDesign — Figure 1 — 从初始组成和目标性质开始，代理提出增删替换等修改，工具预测结构与性质，反思模块再决定下一步。"></a><figcaption><strong>Figure 1</strong><p>从初始组成和目标性质开始，代理提出增删替换等修改，工具预测结构与性质，反思模块再决定下一步。</p><a href="https://arxiv.org/html/2406.13163v1#S1.F1">原始来源</a></figcaption></figure></section><section id="limitations"><h2>适用边界</h2><p>零样本指当前任务无需专门示例或任务训练，不表示性质预测工具没有训练数据。预测器误差、结构稳定性和可合成性仍需验证。可借鉴的是限制明确的可执行修改集合，并用结果历史指导下一次选择。</p></section><section id="sources"><h2>来源与署名</h2><p>本页由 Awesome-Science-Agents contributors 整理，是对所链接作品的编辑导读，并非原论文或独立复现实验。</p><p>原始作品作者: Jia, Shuyi, Zhang, Chao, Fung, Victor</p><p>来源列明的机构: Georgia Institute of Technology</p><a href="https://arxiv.org/pdf/2406.13163">原始来源</a><ol class="source-list"><li><a href="https://arxiv.org/html/2406.13163v1">https://arxiv.org/html/2406.13163v1</a></li><li><a href="https://arxiv.org/abs/2406.13163">https://arxiv.org/abs/2406.13163</a></li><li><a href="https://arxiv.org/html/2406.13163">https://arxiv.org/html/2406.13163</a></li></ol></section><section id="related"><h2>继续阅读</h2><ul><li><a href="../p-7721bd4b311f/">AgentFEM</a></li><li><a href="../p-5db24735609a/">Lifelong Materials Memory</a></li><li><a href="../p-b5e5affb8be7/">White-Box Fluid Control</a></li></ul></section></article></main>
+<footer><strong>Awesome-Science-Agents contributors</strong><p>本页由 Awesome-Science-Agents contributors 整理，是对所链接作品的编辑导读，并非原论文或独立复现实验。</p><a href="https://github.com/zoedsy/awesome-science-agents#citation">Citation</a> · <a href="../../../sitemap.xml">Sitemap</a> · <a href="https://github.com/zoedsy/awesome-science-agents/blob/main/LICENSE">License</a></footer>
+</body>
+</html>

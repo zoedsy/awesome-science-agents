@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#126c54">
+<title>MARS：方法、证据与局限 | Science Agent Atlas</title>
+<meta name="description" content="材料知识、智能体决策和机器人实验如何形成闭环？">
+<link rel="canonical" href="https://zoedsy.github.io/awesome-science-agents/zh/papers/p-49e7f48ca404/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="MARS：方法、证据与局限">
+<meta property="og:description" content="材料知识、智能体决策和机器人实验如何形成闭环？">
+<meta property="og:url" content="https://zoedsy.github.io/awesome-science-agents/zh/papers/p-49e7f48ca404/">
+<meta property="og:site_name" content="Science Agent Atlas">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://zoedsy.github.io/awesome-science-agents/assets/atlas-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MARS：方法、证据与局限">
+<meta name="twitter:description" content="材料知识、智能体决策和机器人实验如何形成闭环？">
+<meta name="twitter:image" content="https://zoedsy.github.io/awesome-science-agents/assets/atlas-preview.png">
+<link rel="alternate" hreflang="en" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-49e7f48ca404/">
+<link rel="alternate" hreflang="zh" href="https://zoedsy.github.io/awesome-science-agents/zh/papers/p-49e7f48ca404/">
+<link rel="alternate" hreflang="x-default" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-49e7f48ca404/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://zoedsy.github.io/awesome-science-agents/#contributors", "name": "Awesome-Science-Agents contributors", "url": "https://github.com/zoedsy/awesome-science-agents"}, {"@type": "WebSite", "@id": "https://zoedsy.github.io/awesome-science-agents/#website", "name": "Science Agent Atlas", "url": "https://zoedsy.github.io/awesome-science-agents/", "inLanguage": ["en", "zh"], "publisher": {"@id": "https://zoedsy.github.io/awesome-science-agents/#contributors"}}, {"@type": "Article", "@id": "https://zoedsy.github.io/awesome-science-agents/zh/papers/p-49e7f48ca404/#page", "url": "https://zoedsy.github.io/awesome-science-agents/zh/papers/p-49e7f48ca404/", "name": "MARS：方法、证据与局限", "description": "材料知识、智能体决策和机器人实验如何形成闭环？", "inLanguage": "zh-CN", "dateModified": "2026-12-15", "isPartOf": {"@id": "https://zoedsy.github.io/awesome-science-agents/#website"}, "publisher": {"@id": "https://zoedsy.github.io/awesome-science-agents/#contributors"}, "headline": "MARS：方法、证据与局限", "author": {"@id": "https://zoedsy.github.io/awesome-science-agents/#contributors"}, "datePublished": "2026-12-15", "mainEntityOfPage": "https://zoedsy.github.io/awesome-science-agents/zh/papers/p-49e7f48ca404/", "citation": ["https://doi.org/10.1016/j.matt.2025.102577", "https://www.sciencedirect.com/science/article/pii/S2590238525006204", "https://english.cas.cn/newsroom/research-news/202602/t20260210_1150376.shtml"]}]}</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/guide.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳至正文</a>
+<header class="site-header"><a class="brand" href="../../../">SCIENCE AGENT <strong>ATLAS</strong></a><nav aria-label="Navigation"><a href="../../">完整导读目录</a> <a href="../../../?lang=zh">交互图谱</a> <a href="https://github.com/zoedsy/awesome-science-agents">GitHub</a></nav><nav class="languages" aria-label="Language"><a href="../../../en/papers/p-49e7f48ca404/" lang="en" hreflang="en">EN</a> <a href="./" lang="zh" hreflang="zh" aria-current="page">中文</a></nav></header>
+<main id="main"><article><header class="page-hero"><p class="eyebrow">论文与工具导读</p><h1>MARS</h1><p class="subtitle">Knowledge-driven autonomous materials research via collaborative multi-agent and robotic system (MARS)</p><p class="meta">文库标注月份: 2026-02 · 资料核对: <time datetime="2026-09-12">2026-09-12</time></p><p class="source-links"><a href="https://doi.org/10.1016/j.matt.2025.102577">原始来源</a></p></header><div class="lead"><p>材料知识、智能体决策和机器人实验如何形成闭环？</p></div><section id="takeaways"><h2>关键要点</h2><ul><li>材料发现的闭环需要真实实验反馈，生成合理的合成计划只是其中一步。</li></ul></section><section id="overview"><h2>方法概览</h2><p>结合专门知识、协作智能体与实验工具，迭代提出合成方案并分析结果。</p><p>以纳米晶与复合材料研究展示计算建议和机器人实验的结合。</p></section><section id="context"><h2>具体研究场景</h2><p>MARS 把材料知识检索、多 agent 决策与机器人实验接成一套流程。研究者用自然语言给出目标，系统需要把知识层面的设计建议转成机器人能执行的合成与分析操作。</p></section><section id="steps"><h2>方法与分析过程</h2><ol><li>协调器组织 19 个专业 agent，使用 16 种领域工具；科学组检索知识与设计方案，混合检索帮助连接不同领域的信息。</li><li>工程组把设计变成可执行协议，执行组控制机器人完成材料实验，将实际产物与测量结果交回系统。</li><li>分析组解释结果并提出下一轮优化策略，研究者可以查看过程、确认设计和下达实验指令，使知识与物理实验形成反馈。</li></ol></section><section id="evidence"><h2>依据、结果与解读</h2><p>论文报告在十轮实验内优化钙钛矿纳米晶合成，使发光从绿色调向目标蓝色。它还设计了仿生多层保护结构的复合材料，并在初始查询后 3.5 小时得到相应水溶液样品。</p><p>这些是特定机器人平台与材料案例的实证。论文以常规研发时间作效率参照，但任务准备、既有设备、知识库和人工确认均需纳入理解，不能把该时间直接推广为所有材料研究的加速倍数。</p></section><section id="visual"><h2>图表导读</h2><p>本页尚未收录可直接展示的原图。回看原文时，建议沿“设计提案 → 实验协议 → 实际合成 → 发光/稳定性表征”核对证据；设计得合理、样品制成和性质改善，是三个需要分别支持的结论。</p></section><section id="limitations"><h2>适用边界</h2><p>材料体系和自动化设备限定了当前适用范围，系统不是凭自然语言就能操作任何实验室。可借鉴的是在知识推理与机器人执行之间设置明确协议，并让实测数据影响下一轮设计。</p></section><section id="sources"><h2>来源与署名</h2><p>本页由 Awesome-Science-Agents contributors 整理，是对所链接作品的编辑导读，并非原论文或独立复现实验。</p><p>原始作品作者: Tongyu Shi, Yutang Li, Zhanlong Wang, Wenhe Xu, Guolai Jiang, Dawei Dai, Jie Zhou, Hao Huang, Rui He, Seeram Ramakrishna, Paul K. Chu, Wenhua Zhou, Xue-Feng Yu</p><p>来源列明的机构: City University of Hong Kong, Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences (部分机构已确认)</p><a href="https://scholars.cityu.edu.hk/en/publications/knowledge-driven-autonomous-materials-research-via-collaborative-/">原始来源</a><ol class="source-list"><li><a href="https://doi.org/10.1016/j.matt.2025.102577">https://doi.org/10.1016/j.matt.2025.102577</a></li><li><a href="https://www.sciencedirect.com/science/article/pii/S2590238525006204">https://www.sciencedirect.com/science/article/pii/S2590238525006204</a></li><li><a href="https://english.cas.cn/newsroom/research-news/202602/t20260210_1150376.shtml">https://english.cas.cn/newsroom/research-news/202602/t20260210_1150376.shtml</a></li></ol></section><section id="related"><h2>继续阅读</h2><ul><li><a href="../p-7721bd4b311f/">AgentFEM</a></li><li><a href="../p-5db24735609a/">Lifelong Materials Memory</a></li><li><a href="../p-b5e5affb8be7/">White-Box Fluid Control</a></li></ul></section></article></main>
+<footer><strong>Awesome-Science-Agents contributors</strong><p>本页由 Awesome-Science-Agents contributors 整理，是对所链接作品的编辑导读，并非原论文或独立复现实验。</p><a href="https://github.com/zoedsy/awesome-science-agents#citation">Citation</a> · <a href="../../../sitemap.xml">Sitemap</a> · <a href="https://github.com/zoedsy/awesome-science-agents/blob/main/LICENSE">License</a></footer>
+</body>
+</html>

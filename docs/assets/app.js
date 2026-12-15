@@ -198,14 +198,18 @@ function renderMap() {
 }
 function renderCards() {
   $('paper-grid').replaceChildren(...shown.slice(0, visibleLimit).map(p => {
-    const button = element('button', 'paper-card'); button.dataset.paper = p.id;
+    const button = element('a', 'paper-card'); button.dataset.paper = p.id;
+    button.href = new URL(`../${state.lang}/papers/${p.id}/`, import.meta.url).href;
     button.setAttribute('aria-label', `${p.name} — ${p[state.lang].problem}`);
     const top = element('div', 'card-top'); top.append(badge(p), element('span', 'card-date', p.date.replace('-', '.')));
     const bottom = element('div', 'card-bottom');
     bottom.append(element('span', 'method-label', label(methods, p.methods[0])), element('span', 'card-open', '↗'));
     button.append(top, element('h4', '', p.name), element('p', 'card-title', p.title),
       element('p', 'card-summary', p[state.lang].problem), bottom);
-    button.addEventListener('click', () => openPaper(p.id)); return button;
+    button.addEventListener('click', event => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault(); openPaper(p.id);
+    }); return button;
   }));
   $('empty-state').hidden = shown.length > 0;
   $('load-more').hidden = visibleLimit >= shown.length;
@@ -228,6 +232,8 @@ function renderDetail(p) {
   root.append(badge(p), heading, element('p', 'detail-fulltitle', p.title), meta);
   root.append(institutionBlock(p, state.lang));
   const links = element('div', 'detail-links');
+  links.append(link(new URL(`../${state.lang}/papers/${p.id}/`, import.meta.url).href,
+    state.lang === 'zh' ? '独立导读页面 ↗' : 'Standalone reading guide ↗'));
   if (p.links.paper) links.append(link(p.links.paper, t('original')));
   if (p.links.code) links.append(link(p.links.code, t('code')));
   const project = p.links.project || p.links.platform || p.links.website || p.links.blog;

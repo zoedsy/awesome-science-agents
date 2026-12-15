@@ -1,4 +1,9 @@
 @charset "UTF-8";
+.discovery-links{margin:0 0 2rem;padding:1.3rem 1.5rem;background:#edf3ed;border:1px solid #dce4dc;border-radius:8px}
+.discovery-links h2{font-size:1rem;margin-bottom:.5rem}
+.discovery-links p,.discovery-links li{font-size:.88rem}
+.discovery-links ul{margin:.6rem 0 0;padding-left:1.3rem}
+.discovery-links a{color:#126c54;text-decoration:underline;text-underline-offset:3px}
 :root {
   color-scheme:light;
   --ink:#243a33;

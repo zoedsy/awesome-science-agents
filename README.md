@@ -27,11 +27,20 @@
 
 Quick links: [Self-evolving agents & continual learning](https://zoedsy.github.io/awesome-science-agents/?lang=en&topic=evolving) · [Paper list](https://zoedsy.github.io/awesome-science-agents/?lang=en&view=list) · [Reading and maintenance guide](docs/DASHBOARD.md).
 
+## Reading library and research guides
+
+**[All English reading guides](https://zoedsy.github.io/awesome-science-agents/en/) · [完整中文导读目录](https://zoedsy.github.io/awesome-science-agents/zh/)** — complete, individually linkable pages with source references, figures, evidence and limitations. The reading library works without JavaScript.
+
+- **Scientific discovery agents:** [English overview](https://zoedsy.github.io/awesome-science-agents/en/topics/ai-agents-for-scientific-discovery/) · [科学发现智能体导读](https://zoedsy.github.io/awesome-science-agents/zh/topics/ai-agents-for-scientific-discovery/).
+- **MLE-bench, ScienceAgentBench and PaperBench:** [Benchmark comparison](https://zoedsy.github.io/awesome-science-agents/en/topics/scientific-agent-benchmarks/) · [科研智能体评测基准对比](https://zoedsy.github.io/awesome-science-agents/zh/topics/scientific-agent-benchmarks/).
+- **Self-evolving scientific agents:** [Memory, tools and training](https://zoedsy.github.io/awesome-science-agents/en/topics/self-evolving-scientific-agents/) · [记忆、工具与模型训练](https://zoedsy.github.io/awesome-science-agents/zh/topics/self-evolving-scientific-agents/).
+
 We're continually improving and expanding this collection. To add a paper, please see [CONTRIBUTING.md](CONTRIBUTING.md) or open an [issue](https://github.com/zoedsy/awesome-science-agents/issues/new/choose). For other inquiries: <zoedusy123@gmail.com>.
 
 ## Contents
 
 - [Interactive atlas](#explore-the-interactive-atlas)
+- [Reading library and research guides](#reading-library-and-research-guides)
 - 🌐 [Science General](#science-general)
   - 🔄 [Self-Evolving Agents and Continual Learning](#self-evolving-agents-and-continual-learning)
   - 📊 [Benchmarks & Evaluation](#benchmarks--evaluation)

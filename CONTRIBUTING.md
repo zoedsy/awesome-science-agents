@@ -8,8 +8,8 @@ Browse the collection in the **[interactive Science Agent Atlas](https://zoedsy.
 
 1. Fork the repo and create a branch off `main`.
 2. Edit `README.md` to add or update an entry.
-3. Keep the atlas in sync: update the bilingual notes and rebuild the data snapshot following the [dashboard maintenance guide](docs/DASHBOARD.md#maintain-the-collection). If you only have a paper suggestion, use the issue template below.
-4. Open a Pull Request — `awesome-lint` will run automatically.
+3. Keep the atlas in sync: update the bilingual notes, run `npm run build`, and commit the generated data, reading pages and sitemap following the [dashboard maintenance guide](docs/DASHBOARD.md#maintain-the-collection). If you only have a paper suggestion, use the issue template below.
+4. Run `npm test`, then open a Pull Request. Site checks and Markdown lint run automatically; `awesome-lint` is advisory.
 
 If you only want to suggest a paper without filing a PR, open an issue using the **Paper Submission** template.
 
@@ -86,7 +86,8 @@ Verify paper metadata and code links using the paper or official project. Link r
 - [ ] Placed in the correct section, in correct chronological order
 - [ ] All links resolve (try them in an incognito window)
 - [ ] No duplicate of an existing entry
-- [ ] `awesome-lint` passes (run `npx awesome-lint` locally if possible)
+- [ ] `npm test` passes and generated pages/data are committed
+- [ ] Markdown lint passes (`npx markdownlint-cli2 "README.md" "CONTRIBUTING.md"`); review advisory `awesome-lint` output
 
 ## Reporting broken links
 

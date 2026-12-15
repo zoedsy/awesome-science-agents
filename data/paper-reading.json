@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-14",
+  "reviewed": "2026-12-15",
   "entries": {
     "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine": {
       "institutions": [],
@@ -54,19 +54,34 @@
       }
     },
     "https://haoming-luo.github.io/agentfem/publications/agentfem-platform/": {
-      "institutions": ["Xi'an Thermal Power Research Institute"],
+      "institutions": [
+        "Xi'an Thermal Power Research Institute"
+      ],
       "affiliationStatus": "verified",
       "institutionSource": "https://haoming-luo.github.io/agentfem/assets/papers/agentfem_platform.pdf#page=1",
       "fullText": "https://haoming-luo.github.io/agentfem/assets/papers/agentfem_platform.pdf",
       "takeaways": {
-        "zh": ["智能体操作有限元工作流，数值内核执行计算；可读的 Python 模型是人与 AI 共同的工作对象。", "同一套仿真结果可以继续形成参数化数据集和代理模型，保留参数、单位与计算来源。"],
-        "en": ["The agent operates the workflow; the numerical kernel computes. A readable Python model is the shared working object.", "The same simulation results can feed parameter datasets and surrogates while retaining parameters, units and computational origin."]
+        "zh": [
+          "智能体操作有限元工作流，数值内核执行计算；可读的 Python 模型是人与 AI 共同的工作对象。",
+          "同一套仿真结果可以继续形成参数化数据集和代理模型，保留参数、单位与计算来源。"
+        ],
+        "en": [
+          "The agent operates the workflow; the numerical kernel computes. A readable Python model is the shared working object.",
+          "The same simulation results can feed parameter datasets and surrogates while retaining parameters, units and computational origin."
+        ]
       },
       "figures": [
         {
           "label": "Figure 1",
-          "images": ["assets/paper-figures/p-7721bd4b311f.png"],
-          "sizes": [[1510, 320]],
+          "images": [
+            "assets/paper-figures/p-7721bd4b311f.png"
+          ],
+          "sizes": [
+            [
+              1510,
+              320
+            ]
+          ],
           "source": "https://haoming-luo.github.io/agentfem/assets/papers/agentfem_platform.pdf#page=4",
           "zh": "沿箭头看工程模型如何进入有限元数值计算，再生成结果、数据集和学习模型。每一层有明确职责，学习结果可以返回下一轮预测或有限元计算。",
           "en": "Follow the engineering model into finite-element computation, then results, datasets and learned models. Each layer has a separate role; learned outputs can feed another prediction or FEM calculation."
@@ -30660,6 +30675,54 @@
           ],
           "visual": "No figure or results table is selected for this entry. Compare the README parameters with its structured-output example, then inspect the evaluation report for the evidence checked by each new case.",
           "caveat": "The current checks do not establish live-agent uplift over a no-skill baseline or validate every external solver, materials model or HPC environment. Preserve numerical assumptions and validate the particular simulation separately."
+        }
+      }
+    },
+    "https://github.com/healthvietnam/healthvietnam.com": {
+      "institutions": [],
+      "affiliationStatus": "not-stated",
+      "institutionSource": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/README.md",
+      "fullText": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/README.md",
+      "takeaways": {
+        "zh": [
+          "将循证指南检索（8 种在线语言）、公式方法学查询与 37 个无状态临床计算拆分为只读 MCP 工具，并用规范 URL 进行溯源。",
+          "适用于科普、健康信息检索与公式核对场景；定位为非诊断性的信息参考工具，不能替代临床医生评估。"
+        ],
+        "en": [
+          "Separates evidence-based guide retrieval (8 live languages), clinical methodology lookup, and 37 stateless calculators into read-only MCP tools with canonical URL provenance.",
+          "Designed for informational, non-diagnostic health reference and formula verification rather than clinical diagnosis or treatment decisions."
+        ]
+      },
+      "figures": [],
+      "tables": [],
+      "guide": {
+        "zh": {
+          "context": "在健康与生物医学问答场景中，大模型容易混淆不同地区的 BMI 切点（如 WHO 亚太标准 ≥23/≥25）或 SI 与常规检验单位（mmol/L 与 mg/dL）。该项目将结构化多语言医学目录、技能文件与免鉴权只读远程 MCP 工具结合，使智能体在作答前可调用确定性计算与指南元数据。",
+          "steps": [
+            "通过 npx skills add healthvietnam/healthvietnam.com 安装 5 个 SKILL.md 技能，或将 Streamable HTTP MCP 端点（https://healthvietnam.com/mcp）接入客户端。",
+            "调用 get_clinical_methodology 或 calculate_health_metric 传入结构化参数（如 eGFR CKD-EPI 2021、FIB-4 或 WHO 亚太 BMI），并核对返回的公式版本与参考范围。",
+            "调用 search_medical_guides 或 get_medical_knowledge_graph 获取对应语言页面的规范 HTML 链接，并在输出中保留非诊断提示与红旗就医提醒。"
+          ],
+          "evidence": [
+            "固定版本文档记载目录包含 28 个临床专科、131 个子专科与 961 个 A-Z 主题（8 种在线语言站点 + 7 种网关语言目录），并附 CERN Zenodo 归档 DOI（10.5281/zenodo.25181432）。",
+            "mcp/README.md 列出了 5 个只读 MCP 工具与 37 个无状态计算器/筛查工具（网页端共 41 个本地隐私工具），但仓库未包含服务端源码实现与外部端到端医学问答基准测试结果。"
+          ],
+          "visual": "本条目未选用图片或结果表。可对照 README.md 与 mcp/README.md 查看工具清单、参数模式及 15 语言目录结构。",
+          "caveat": "服务端 Cloudflare Worker 源码未随文档仓库一并公开，且项目定位为非诊断性科普与信息参考资源，尚未报告独立第三方临床准确率评测。"
+        },
+        "en": {
+          "context": "In biomedical and consumer-health Q&A, LLMs frequently mix up regional BMI cutoffs (such as WHO Asia-Pacific thresholds >=23/>=25) or SI vs. conventional lab units (mmol/L vs. mg/dL). This project pairs a structured multilingual medical directory and SKILL.md definitions with a zero-auth read-only Remote MCP server so agents can run deterministic formula calculations and retrieve canonical guides.",
+          "steps": [
+            "Install the 5 SKILL.md skills via npx skills add healthvietnam/healthvietnam.com or connect an MCP client to the Streamable HTTP endpoint (https://healthvietnam.com/mcp).",
+            "Invoke get_clinical_methodology or calculate_health_metric with structured inputs (such as CKD-EPI 2021 eGFR, FIB-4, or WHO Asia-Pacific BMI) and inspect the returned formula version and reference thresholds.",
+            "Use search_medical_guides or get_medical_knowledge_graph to retrieve canonical HTML guide URLs across 8 live languages while preserving non-diagnostic and emergency red-flag disclaimers."
+          ],
+          "evidence": [
+            "The pinned README documents 28 clinical specialties, 131 sub-specialties, and 961 A-Z topics across 8 live web editions and 7 gateway locales, archived under CERN Zenodo DOI 10.5281/zenodo.25181432.",
+            "mcp/README.md documents 5 read-only MCP tools and 37 stateless calculators/screeners (41 browser-private tools on the web); server-side Worker source code and independent third-party clinical QA benchmarks are not included in the repository."
+          ],
+          "visual": "No figure or results table is selected for this entry. Inspect README.md and mcp/README.md for the tool catalog, parameter schemas, and 15-language directory layout.",
+          "caveat": "Server-side Worker source code is not published in the documentation repository, and the project is an informational, non-diagnostic reference without independent third-party clinical accuracy benchmarks."
         }
       }
     }

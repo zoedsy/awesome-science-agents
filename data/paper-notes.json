@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-14",
+  "reviewed": "2026-12-15",
   "entries": {
     "https://github.com/pjrpjr/academic-sota-falsifier-viral-engine": {
       "name": "Epistemic Verify",
@@ -38,7 +38,11 @@
     "https://haoming-luo.github.io/agentfem/publications/agentfem-platform/": {
       "name": "AgentFEM",
       "kind": "tool",
-      "methods": ["simulation", "tools", "evaluation"],
+      "methods": [
+        "simulation",
+        "tools",
+        "evaluation"
+      ],
       "zh": {
         "problem": "让人和 AI 智能体使用同一份可读的有限元模型，而不是在对话、临时求解脚本和结果文件之间反复转换。",
         "method": "用 Python 表达研究类型、网格、材料、载荷和求解步骤；以 FEniCSx、UFL 和 PETSc 执行数值计算，并将结果连接到参数化仿真、数据集和代理模型。",
@@ -49,7 +53,9 @@
         "method": "Express studies, meshes, materials, loads and solution steps in Python; execute with FEniCSx, UFL and PETSc; connect recorded results to parameter campaigns, datasets and surrogate models.",
         "evaluation": "The August 2026 technical report demonstrates version 0.2.1 using a cantilever, inclusion-wave propagation and a C3D10H periodic porous cell. It is a software/case report, not an autonomous-agent success-rate benchmark or general industrial validation."
       },
-      "authors": ["Haoming Luo"],
+      "authors": [
+        "Haoming Luo"
+      ],
       "sourceTitle": "AgentFEM: An AI-Native Open-Source Platform for Finite-Element Computing",
       "sources": [
         "https://haoming-luo.github.io/agentfem/publications/agentfem-platform/",
@@ -3976,6 +3982,37 @@
       ],
       "basis": "project",
       "reviewed": "2026-12-05",
+      "evolving": false
+    },
+    "https://github.com/healthvietnam/healthvietnam.com": {
+      "name": "Health Vietnam",
+      "kind": "tool",
+      "methods": [
+        "tools",
+        "retrieval"
+      ],
+      "zh": {
+        "problem": "为生物医学与健康研究及科普问答智能体提供可溯源的多语言循证医学知识检索、知识图谱查询与无状态临床指标计算能力，避免大模型在检验单位换算和亚太阈值上产生幻觉。",
+        "method": "以 CC BY 4.0 协议开放覆盖 28 个临床专科与 961 个 A-Z 主题的 15 语言参考目录与 5 个 SKILL.md 技能包，并配套公开免鉴权 Streamable HTTP Remote MCP（https://healthvietnam.com/mcp），暴露医学检索、2 级知识图谱、方法学元数据与 37 个无状态计算器/筛查工具。",
+        "evaluation": "项目公开了 41 个前端隐私临床计算器与 37 个可通过 MCP/JSON API 调用的无状态公式（覆盖 WHO 亚太 BMI/TDEE、CKD-EPI 2021 eGFR、FIB-4、AHA PREVENT 等指南），且所有工具结果均返回可核验的规范网页链接；仓库尚未提供独立第三方临床问答准确率基准评测。"
+      },
+      "en": {
+        "problem": "Provide biomedical and health research agents with traceable multilingual medical guide retrieval, knowledge-graph traversal, and stateless clinical metric computation while reducing LLM errors on SI lab unit conversions and WHO Asia-Pacific thresholds.",
+        "method": "Packages a CC BY 4.0 15-language reference directory (28 specialties, 961 A-Z topics) and 5 SKILL.md agent skills alongside a public zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp) exposing 5 read-only tools: medical search, 2-level knowledge graph, topic index, clinical methodology metadata, and 37 stateless calculators.",
+        "evaluation": "Publishes 41 browser-private web calculators and 37 stateless MCP/JSON API tools implementing cited clinical formulas (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, AHA PREVENT) with canonical citation links; independent third-party benchmark evaluations of end-to-end agent diagnostic accuracy are not reported."
+      },
+      "authors": [
+        "Health Vietnam"
+      ],
+      "sourceTitle": "Health Vietnam: Open Multilingual Clinical Reference, Agent Skills, and Zero-Auth Health MCP",
+      "sources": [
+        "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/README.md",
+        "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/mcp/README.md",
+        "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/HEALTH-CALCULATORS.md",
+        "https://doi.org/10.5281/zenodo.25181432"
+      ],
+      "basis": "project",
+      "reviewed": "2026-12-15",
       "evolving": false
     }
   }

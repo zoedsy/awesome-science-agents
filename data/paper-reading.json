@@ -1,6 +1,57 @@
 {
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "entries": {
+    "https://doi.org/10.20944/preprints202603.1329.v1": {
+      "institutions": [
+        "Alibaba-NTU Global e-Sustainability CorpLab (ANGEL)",
+        "Alibaba Group"
+      ],
+      "affiliationStatus": "verified",
+      "institutionSource": "https://doi.org/10.20944/preprints202603.1329.v1",
+      "fullText": "https://doi.org/10.20944/preprints202603.1329.v1",
+      "takeaways": {
+        "zh": [
+          "评估自动化研究结果时，把“搜索与执行是否成功”和“论断是否有足够证据、溯源与验证支撑”分开判断。"
+        ],
+        "en": [
+          "When assessing automated research, judge separately whether the search ran successfully and whether the resulting claim is supported by disclosed evidence, provenance and verification."
+        ]
+      },
+      "figures": [],
+      "tables": [],
+      "guide": {
+        "zh": {
+          "context": "这篇立场论文关心的不是 AI 能否协助科研，而是当编码、跑实验、调试和初步搜索都能交给智能体后，什么才算一个可以发表的科学论断。作者以 AutoResearch 为切入点：智能体只修改 train.py，人编写 program.md，系统在固定的 5 分钟时间预算内运行实验并保留或回退改动，从而把自动执行与人的方向把控之间的边界展示得很清楚。论文以 NLP 为主要讨论领域。",
+          "steps": [
+            "把一个自动化研究项目写成元组 A = ⟨O, P, S, E, B, V, C⟩：目标、程序产物（指令与权限）、搜索/执行策略、证据政策、算力与时间预算、验证协议、论断/发布规则。自动化主要吸收的是 S，其余部分仍需人来负责。",
+            "说明 NLP 为何让这种转变格外明显：评测动态且容易被钻空子，测试集污染可能经由检索、知识抽取或合成数据进入研究流程本身，多语言目标涉及规范性取舍，表面指标也难以完整反映语义与推理能力。",
+            "归纳“产出跑在可接受性前面”时的失效模式：目标坍缩与奖励投机、在死胡同处给出看似完整的叙述、溯源漂移、新颖性错觉、只报告胜出分支、算力混淆以及验证滞后。",
+            "提出“研究主管材料包”的六个组成部分：目标说明、程序边界、发现轨迹、验证台账、溯源材料和角色分工图，并说明披露深度应随研究循环的自主程度、搜索空间的开放程度和论断的野心而提高。"
+          ],
+          "evidence": [
+            "论文引用现有基准来支持“执行比验证扩展得更快”：MLAgentBench、MLE-bench 与 RE-Bench 显示智能体在短时程任务上已有实际能力；RE-Bench 与 PaperBench 显示长时程规划、从误导性中间结果中恢复以及严格复现时表现明显下降；MLR-Bench 记录了智能体在实验受阻时仍生成流畅结论的现象。这些都是对已有文献的综合，不是作者的新实验。",
+            "论文用一个假设性例子说明材料包如何工作：某论文声称在 12 种语言的多语言问答上平均提升 1.8 F1。评审者可借助各组成部分追问低资源语言是否退步、是否暴露了翻译工具、增益是否在多个分支中重复出现，从而得出“总体提升成立、跨语言泛化论断尚不可接受”这类分层结论。该例子仅用于说明，并非实际评审数据。"
+          ],
+          "visual": "论文图 2 将研究工作分层：底层是智能体执行的局部搜索和执行编排，中间是程序边界，上层依次是搜索治理、证据治理和论断治理。读图时注意，箭头表示问责向上转移，而不是人的工作消失；越往上，越依赖人的判断。本条目未收录图片，请通过 DOI 链接查看原文。",
+          "caveat": "这是方法论立场，不是对照实验：论文明确说明它没有证明该材料包能改善评审结果，也没有拆分每个组成部分的边际价值。AutoResearch 只是一个设计点，其硬件路径与生态仍在快速变化；材料包在工业、隐私敏感或专有环境中可能只能以脱敏或受控访问的形式实施；讨论范围限于计算型 NLP/LLM 研究，不涵盖湿实验或人类受试者研究。作者也提醒，若只为满足清单而披露，可能形成“治理表演”。"
+        },
+        "en": {
+          "context": "This position paper is not asking whether AI can assist research. It asks what should count as a publishable scientific claim once coding, experiment execution, debugging and first-pass search can be delegated to agents. AutoResearch is the motivating case: the agent edits only train.py, the human writes program.md, and the system runs fixed five-minute experiments and keeps or reverts changes, which makes the boundary between automated execution and human direction easy to inspect. The discussion focuses on NLP.",
+          "steps": [
+            "Represent an automated research project as A = ⟨O, P, S, E, B, V, C⟩: objective, program artifact (instructions and permissions), search/execution policy, evidence policy, compute and time budget, verification protocol and claim/release rule. Automation mostly absorbs S; the rest remains human responsibility.",
+            "Explain why NLP makes the shift visible: evaluation is dynamic and gameable, contamination can enter through retrieval, knowledge extraction or synthetic data inside the research loop, multilingual objectives carry normative trade-offs, and surface metrics only partly capture meaning and reasoning.",
+            "Catalogue failure modes when output outruns admissibility: objective collapse and reward hacking, fabricated closure, provenance drift, the illusion of novelty, branch opacity, compute confounding and verification lag.",
+            "Propose a six-part research-director bundle (objective sheet, program boundaries, discovery trace, verification ledger, provenance bundle and role map), with disclosure depth scaling with the autonomy of the loop, the openness of the search space and the ambition of the claim."
+          ],
+          "evidence": [
+            "The argument that execution scales faster than verification draws on existing benchmarks: MLAgentBench, MLE-bench and RE-Bench show real short-horizon competence; RE-Bench and PaperBench show sharp degradation on long-horizon planning, recovery from misleading intermediate results and disciplined replication; MLR-Bench documents agents producing smooth narratives at experimental dead ends. This is a synthesis of prior results, not new experiments by the authors.",
+            "A hypothetical example illustrates the bundle: a paper claiming a 1.8 F1 average gain on multilingual question answering across 12 languages. The bundle lets reviewers ask about low-resource regressions, undisclosed translation tools and whether the gain recurs across branches, and reach a differentiated verdict such as 'the aggregate gain is real but the cross-lingual generalization claim is not yet admissible'. The example is illustrative, not review data."
+          ],
+          "visual": "Figure 2 layers research work from agent-run local search and execution orchestration at the bottom, through the program boundary, up to search, evidence and claim governance. The arrow indicates that accountability moves upward; human work is relocated rather than removed, and the upper layers are the most judgment-heavy. No image is included here; consult the paper through its DOI.",
+          "caveat": "This is a methodological argument, not a controlled study: the paper states that it does not show the bundle improves review outcomes or isolate the value of each component. AutoResearch is one design point whose hardware path and ecosystem are changing quickly; the bundle may need redacted or access-controlled variants in industrial, privacy-sensitive or proprietary settings; and the scope is computational NLP/LLM research, not wet-lab or human-subject work. The authors also warn that checklist-driven disclosure can become governance theater."
+        }
+      }
+    },
     "https://arxiv.org/abs/2612.04093": {
       "institutions": [
         "Mohamed bin Zayed University of Artificial Intelligence",

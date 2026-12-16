@@ -20215,6 +20215,94 @@
       }
     },
     {
+      "id": "p-3c3fe11aa2d9",
+      "title": "Health Vietnam: Open Multilingual Clinical Reference, Agent Skills, and Zero-Auth Health MCP",
+      "date": "2026-12",
+      "domain": "life",
+      "section": "Life Science",
+      "links": {
+        "code": "https://github.com/healthvietnam/healthvietnam.com",
+        "project": "https://healthvietnam.com/en/ai-agent"
+      },
+      "name": "Health Vietnam",
+      "kind": "tool",
+      "methods": [
+        "tools",
+        "retrieval"
+      ],
+      "zh": {
+        "problem": "为生物医学与健康研究及科普问答智能体提供可溯源的多语言循证医学知识检索、知识图谱查询与无状态临床指标计算能力，避免大模型在检验单位换算和亚太阈值上产生幻觉。",
+        "method": "以 CC BY 4.0 协议开放覆盖 28 个临床专科与 961 个 A-Z 主题的 15 语言参考目录与 5 个 SKILL.md 技能包，并配套公开免鉴权 Streamable HTTP Remote MCP（https://healthvietnam.com/mcp），暴露医学检索、2 级知识图谱、方法学元数据与 37 个无状态计算器/筛查工具。",
+        "evaluation": "项目公开了 41 个前端隐私临床计算器与 37 个可通过 MCP/JSON API 调用的无状态公式（覆盖 WHO 亚太 BMI/TDEE、CKD-EPI 2021 eGFR、FIB-4、AHA PREVENT 等指南），且所有工具结果均返回可核验的规范网页链接；仓库尚未提供独立第三方临床问答准确率基准评测。"
+      },
+      "en": {
+        "problem": "Provide biomedical and health research agents with traceable multilingual medical guide retrieval, knowledge-graph traversal, and stateless clinical metric computation while reducing LLM errors on SI lab unit conversions and WHO Asia-Pacific thresholds.",
+        "method": "Packages a CC BY 4.0 15-language reference directory (28 specialties, 961 A-Z topics) and 5 SKILL.md agent skills alongside a public zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp) exposing 5 read-only tools: medical search, 2-level knowledge graph, topic index, clinical methodology metadata, and 37 stateless calculators.",
+        "evaluation": "Publishes 41 browser-private web calculators and 37 stateless MCP/JSON API tools implementing cited clinical formulas (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, AHA PREVENT) with canonical citation links; independent third-party benchmark evaluations of end-to-end agent diagnostic accuracy are not reported."
+      },
+      "authors": [
+        "Health Vietnam"
+      ],
+      "sourceTitle": "Health Vietnam: Open Multilingual Clinical Reference, Agent Skills, and Zero-Auth Health MCP",
+      "sources": [
+        "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/README.md",
+        "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/mcp/README.md",
+        "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/HEALTH-CALCULATORS.md",
+        "https://doi.org/10.5281/zenodo.25181432"
+      ],
+      "basis": "project",
+      "reviewed": "2026-12-15",
+      "evolving": false,
+      "reading": {
+        "institutions": [],
+        "affiliationStatus": "not-stated",
+        "institutionSource": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/README.md",
+        "fullText": "https://github.com/healthvietnam/healthvietnam.com/blob/cb384e8cb3a7a889f04489cb3bb5f943768b107b/README.md",
+        "takeaways": {
+          "zh": [
+            "将循证指南检索（8 种在线语言）、公式方法学查询与 37 个无状态临床计算拆分为只读 MCP 工具，并用规范 URL 进行溯源。",
+            "适用于科普、健康信息检索与公式核对场景；定位为非诊断性的信息参考工具，不能替代临床医生评估。"
+          ],
+          "en": [
+            "Separates evidence-based guide retrieval (8 live languages), clinical methodology lookup, and 37 stateless calculators into read-only MCP tools with canonical URL provenance.",
+            "Designed for informational, non-diagnostic health reference and formula verification rather than clinical diagnosis or treatment decisions."
+          ]
+        },
+        "figures": [],
+        "tables": [],
+        "guide": {
+          "zh": {
+            "context": "在健康与生物医学问答场景中，大模型容易混淆不同地区的 BMI 切点（如 WHO 亚太标准 ≥23/≥25）或 SI 与常规检验单位（mmol/L 与 mg/dL）。该项目将结构化多语言医学目录、技能文件与免鉴权只读远程 MCP 工具结合，使智能体在作答前可调用确定性计算与指南元数据。",
+            "steps": [
+              "通过 npx skills add healthvietnam/healthvietnam.com 安装 5 个 SKILL.md 技能，或将 Streamable HTTP MCP 端点（https://healthvietnam.com/mcp）接入客户端。",
+              "调用 get_clinical_methodology 或 calculate_health_metric 传入结构化参数（如 eGFR CKD-EPI 2021、FIB-4 或 WHO 亚太 BMI），并核对返回的公式版本与参考范围。",
+              "调用 search_medical_guides 或 get_medical_knowledge_graph 获取对应语言页面的规范 HTML 链接，并在输出中保留非诊断提示与红旗就医提醒。"
+            ],
+            "evidence": [
+              "固定版本文档记载目录包含 28 个临床专科、131 个子专科与 961 个 A-Z 主题（8 种在线语言站点 + 7 种网关语言目录），并附 CERN Zenodo 归档 DOI（10.5281/zenodo.25181432）。",
+              "mcp/README.md 列出了 5 个只读 MCP 工具与 37 个无状态计算器/筛查工具（网页端共 41 个本地隐私工具），但仓库未包含服务端源码实现与外部端到端医学问答基准测试结果。"
+            ],
+            "visual": "本条目未选用图片或结果表。可对照 README.md 与 mcp/README.md 查看工具清单、参数模式及 15 语言目录结构。",
+            "caveat": "服务端 Cloudflare Worker 源码未随文档仓库一并公开，且项目定位为非诊断性科普与信息参考资源，尚未报告独立第三方临床准确率评测。"
+          },
+          "en": {
+            "context": "In biomedical and consumer-health Q&A, LLMs frequently mix up regional BMI cutoffs (such as WHO Asia-Pacific thresholds >=23/>=25) or SI vs. conventional lab units (mmol/L vs. mg/dL). This project pairs a structured multilingual medical directory and SKILL.md definitions with a zero-auth read-only Remote MCP server so agents can run deterministic formula calculations and retrieve canonical guides.",
+            "steps": [
+              "Install the 5 SKILL.md skills via npx skills add healthvietnam/healthvietnam.com or connect an MCP client to the Streamable HTTP endpoint (https://healthvietnam.com/mcp).",
+              "Invoke get_clinical_methodology or calculate_health_metric with structured inputs (such as CKD-EPI 2021 eGFR, FIB-4, or WHO Asia-Pacific BMI) and inspect the returned formula version and reference thresholds.",
+              "Use search_medical_guides or get_medical_knowledge_graph to retrieve canonical HTML guide URLs across 8 live languages while preserving non-diagnostic and emergency red-flag disclaimers."
+            ],
+            "evidence": [
+              "The pinned README documents 28 clinical specialties, 131 sub-specialties, and 961 A-Z topics across 8 live web editions and 7 gateway locales, archived under CERN Zenodo DOI 10.5281/zenodo.25181432.",
+              "mcp/README.md documents 5 read-only MCP tools and 37 stateless calculators/screeners (41 browser-private tools on the web); server-side Worker source code and independent third-party clinical QA benchmarks are not included in the repository."
+            ],
+            "visual": "No figure or results table is selected for this entry. Inspect README.md and mcp/README.md for the tool catalog, parameter schemas, and 15-language directory layout.",
+            "caveat": "Server-side Worker source code is not published in the documentation repository, and the project is an informational, non-diagnostic reference without independent third-party clinical accuracy benchmarks."
+          }
+        }
+      }
+    },
+    {
       "id": "p-b6c4e1d9d678",
       "title": "ADMET-EvO: a self-evolving scientific agent for sustained research across heterogeneous tasks",
       "date": "2026-09",

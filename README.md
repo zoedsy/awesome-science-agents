@@ -205,6 +205,8 @@ See the [reading guide](docs/self-evolving-science.md) for mechanisms, scientifi
 
 🧬 Biology · Botany · Zoology · Microbiology · Neuroscience · Medicine.
 
+[2026-12] ![Clinical](https://img.shields.io/badge/Clinical-2da44e) ![LLM-Tool](https://img.shields.io/badge/LLM--Tool-1f6feb) "Health Vietnam: Open Multilingual Clinical Reference, Agent Skills, and Zero-Auth Health MCP." Health Vietnam. Open-source release 2026. [code](https://github.com/healthvietnam/healthvietnam.com) | [project](https://healthvietnam.com/en/ai-agent)
+
 [2026-09] ![LLM-Tool](https://img.shields.io/badge/LLM--Tool-1f6feb) ![Drug-Discovery](https://img.shields.io/badge/Drug--Discovery-2da44e) "ADMET-EvO: a self-evolving scientific agent for sustained research across heterogeneous tasks." Yiling Zhou et al. arXiv 2026. [paper](https://arxiv.org/abs/2609.10121)
 
 [2026-04] ![Multi-Agent](https://img.shields.io/badge/Multi--Agent-1f6feb) ![Drug-Discovery](https://img.shields.io/badge/Drug--Discovery-2da44e) "An autonomous LLM-agent platform for computational binder design and conjugation-aware prioritization of antibody–drug conjugates." Ganggang Liu et al. bioRxiv 2026. [paper](https://www.biorxiv.org/content/10.64898/2026.04.21.719907v1) | [code](https://github.com/liugangg/oih-platform)

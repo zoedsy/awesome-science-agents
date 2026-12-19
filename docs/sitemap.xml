@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://zoedsy.github.io/awesome-science-agents/en/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://zoedsy.github.io/awesome-science-agents/en/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://zoedsy.github.io/awesome-science-agents/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zoedsy.github.io/awesome-science-agents/en/" />
@@ -300,6 +300,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-6fff3dd2bdbd/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://zoedsy.github.io/awesome-science-agents/zh/papers/p-6fff3dd2bdbd/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-6fff3dd2bdbd/" />
+  </url>
+  <url>
+    <loc>https://zoedsy.github.io/awesome-science-agents/en/papers/p-70c98d45215d/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-70c98d45215d/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zoedsy.github.io/awesome-science-agents/zh/papers/p-70c98d45215d/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-70c98d45215d/" />
   </url>
   <url>
     <loc>https://zoedsy.github.io/awesome-science-agents/en/papers/p-70d70b5d8f42/</loc>
@@ -772,11 +779,11 @@
   </url>
   <url>
     <loc>https://zoedsy.github.io/awesome-science-agents/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://zoedsy.github.io/awesome-science-agents/zh/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://zoedsy.github.io/awesome-science-agents/en/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://zoedsy.github.io/awesome-science-agents/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zoedsy.github.io/awesome-science-agents/en/" />
@@ -1074,6 +1081,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-6fff3dd2bdbd/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://zoedsy.github.io/awesome-science-agents/zh/papers/p-6fff3dd2bdbd/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-6fff3dd2bdbd/" />
+  </url>
+  <url>
+    <loc>https://zoedsy.github.io/awesome-science-agents/zh/papers/p-70c98d45215d/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-70c98d45215d/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://zoedsy.github.io/awesome-science-agents/zh/papers/p-70c98d45215d/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-70c98d45215d/" />
   </url>
   <url>
     <loc>https://zoedsy.github.io/awesome-science-agents/zh/papers/p-70d70b5d8f42/</loc>

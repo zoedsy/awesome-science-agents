@@ -75,6 +75,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md#tag-taxonomy) for tag definitions.
 
 [2026-05] ![Multi-Agent](https://img.shields.io/badge/Multi--Agent-1f6feb) ![Framework](https://img.shields.io/badge/Framework-1f6feb) "AION: Next-Generation Tasks and Practical Harness for Time Series." Tianxiang Zhan et al. arXiv 2026. [paper](https://arxiv.org/abs/2605.25045) | [code](https://github.com/ztxtech/aion) | [project](https://ztxtech.github.io/aion/)
 
+[2026-04] ![Multi-Agent](https://img.shields.io/badge/Multi--Agent-1f6feb) "Ivy Tendril for parallel coding agents, Git worktrees and code review." Ivy Interactive. Source-available software (FSL-1.1-ALv2). [code](https://github.com/Ivy-Interactive/Ivy-Tendril) | [project](https://github.com/Ivy-Interactive/Ivy-Tendril/blob/ae5064bed7e7f313b5715219f315c71d3ed00ef2/src/Ivy.Tendril.Docs/Docs/01_GettingStarted/01_Introduction.md)
+
 [2026-03] ![Survey](https://img.shields.io/badge/Survey-1f6feb) "The AutoResearch Moment: From Experimenter to Research Director." Chaoyue He et al. Preprints.org 2026. [paper](https://doi.org/10.20944/preprints202603.1329.v1)
 
 [2026-01] ![Survey](https://img.shields.io/badge/Survey-1f6feb) "Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts." Dhruv Trehan and Paras Chopra. arXiv 2026. [paper](https://arxiv.org/abs/2601.03315)

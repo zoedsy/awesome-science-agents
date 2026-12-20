@@ -855,6 +855,72 @@
         }
       }
     },
+    "https://github.com/Ivy-Interactive/Ivy-Tendril": {
+      "institutions": [
+        "Ivy Interactive"
+      ],
+      "affiliationStatus": "verified",
+      "institutionSource": "https://github.com/Ivy-Interactive/Ivy-Tendril/blob/ae5064bed7e7f313b5715219f315c71d3ed00ef2/src/Ivy.Tendril.Docs/Docs/01_GettingStarted/01_Introduction.md",
+      "fullText": "https://github.com/Ivy-Interactive/Ivy-Tendril/blob/ae5064bed7e7f313b5715219f315c71d3ed00ef2/README.md",
+      "takeaways": {
+        "zh": [
+          "独立工作树让评审者能分别检查不同方案的代码差异。",
+          "每项测试只能回答它实际检查的问题。复核分析结果还需要数据版本和预先约定的比较标准。"
+        ],
+        "en": [
+          "Separate worktrees let a reviewer inspect each proposed implementation on its own.",
+          "A test answers only the question it checks. Reproducing an analysis also requires a known dataset version and explicit comparison criteria."
+        ]
+      },
+      "figures": [
+        {
+          "label": "Ivy Tendril · Plan lifecycle / 计划流程",
+          "images": [
+            "https://raw.githubusercontent.com/Ivy-Interactive/Ivy-Tendril/ae5064bed7e7f313b5715219f315c71d3ed00ef2/src/Ivy.Tendril.Docs/Assets/PlanLifecycle.png"
+          ],
+          "source": "https://github.com/Ivy-Interactive/Ivy-Tendril/blob/ae5064bed7e7f313b5715219f315c71d3ed00ef2/src/Ivy.Tendril.Docs/Docs/02_Concepts/01_Plans.md#plan-states",
+          "zh": "从左侧的 GitHub 工单或人工输入出发，沿箭头读到草稿和评审。右侧向下的箭头表示创建拉取请求，上方的回路把后续建议送回收件箱。",
+          "en": "Follow an issue or a human suggestion from the inbox through drafting and review. The downward arrow opens a pull request. The upper loop sends follow-up recommendations back to the inbox.",
+          "sizes": [
+            [
+              1224,
+              443
+            ]
+          ]
+        }
+      ],
+      "tables": [],
+      "guide": {
+        "zh": {
+          "context": "以维护数据分析脚本为例。一位研究者想同时尝试两种缺失值处理方法，并检查各自对样本数的影响。这个假设场景说明如何组织代码评审，项目方没有报告这项实验。",
+          "steps": [
+            "为两种方法各写一份计划，记录要改的代码和预期行为。例如，列出哪些输入行应保留，以及如何检查输出的行数。",
+            "让智能体在各自的 Git 工作树中实现方案。配置构建、格式和测试命令，让每次执行都能留下可检查的输出。",
+            "在评审界面逐项对照计划、代码差异和测试日志。需要修改时可在原工作树继续，认可方案后可创建拉取请求。"
+          ],
+          "evidence": [
+            "项目的计划文档列出了每个计划保存的修订记录、检查结果和工作树路径。任务日志另行保存，便于从一次失败的检查追溯到当时的执行过程。",
+            "项目文档还说明，构建失败时智能体可以根据日志修改代码。若反复失败并达到配置的上限，计划会标为失败。评审者可查看失败的尝试。"
+          ],
+          "visual": "沿流程图找到 Review，再回看两项计划各自的测试。即使两份实现都通过行数检查，研究者仍需核对它们删掉了哪些样本。",
+          "caveat": "工作树分隔代码改动，外部数据和运行环境仍可能共享。研究者需要另行记录输入版本，并判断缺失值处理是否会引入偏差。"
+        },
+        "en": {
+          "context": "Consider a researcher maintaining an analysis script who wants to try two ways of handling missing values and track how each affects sample size. This is an illustrative use of the review workflow. The project reports no such experiment.",
+          "steps": [
+            "Draft a plan for each approach. Specify the intended edits and the expected behavior, including which input rows to retain and how to check the output count.",
+            "Let the agents implement the plans in separate Git worktrees. Configure build, formatting and test commands so each attempt leaves output for review.",
+            "Compare the plan, diff and test logs in the review panel. Request another revision in the same worktree or approve the change to open a pull request."
+          ],
+          "evidence": [
+            "The plan documentation lists revisions, verification results and worktree paths for each plan. Separate job logs allow a reviewer to trace a failed check back to the run that produced it.",
+            "The lifecycle guide describes how build failures return to the agent with logs. Repeated failures can reach a configured limit, leaving a failed plan available for inspection."
+          ],
+          "visual": "Follow the diagram to Review and revisit the checks for each plan. Both implementations might pass a row-count test while dropping different observations.",
+          "caveat": "Worktrees separate code changes. They may still share external data and runtime environments. Researchers must track input versions and assess whether the treatment of missing values introduces bias."
+        }
+      }
+    },
     "https://arxiv.org/abs/2601.03315": {
       "institutions": [],
       "affiliationStatus": "not-stated",

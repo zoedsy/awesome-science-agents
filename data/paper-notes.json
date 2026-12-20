@@ -289,6 +289,40 @@
       "reviewed": "2026-12-20",
       "evolving": false
     },
+    "https://github.com/Ivy-Interactive/Ivy-Tendril": {
+      "name": "Ivy Tendril",
+      "kind": "tool",
+      "methods": [
+        "multi-agent",
+        "tools"
+      ],
+      "zh": {
+        "problem": "多个编程智能体同时修改同一份分析代码时，研究者怎样把每项改动与对应的计划、测试和评审意见联系起来？",
+        "method": "Ivy Tendril 为并行任务分配独立的 Git 工作树，按项目配置运行检查。评审者可以对照计划、代码差异和检查日志，决定是否创建拉取请求。",
+        "evaluation": "项目文档展示了任务记录和人工评审流程，未报告科研代码复现率或科学结论准确性的对照实验。"
+      },
+      "en": {
+        "problem": "When several coding agents edit an analysis repository in parallel, how can a researcher match each change to its plan, tests and review history?",
+        "method": "Ivy Tendril gives concurrent tasks separate Git worktrees and runs configured checks. Reviewers can compare the plan, diff and logs before deciding whether to open a pull request.",
+        "evaluation": "The documentation describes the records available for review. It reports no controlled study of reproducibility or scientific accuracy."
+      },
+      "authors": [
+        "Ivy Interactive"
+      ],
+      "sourceTitle": "Ivy Tendril",
+      "sources": [
+        "https://github.com/Ivy-Interactive/Ivy-Tendril/blob/ae5064bed7e7f313b5715219f315c71d3ed00ef2/README.md",
+        "https://github.com/Ivy-Interactive/Ivy-Tendril/releases/tag/v1.0.16",
+        "https://github.com/Ivy-Interactive/Ivy-Tendril/blob/ae5064bed7e7f313b5715219f315c71d3ed00ef2/src/Ivy.Tendril.Docs/Docs/01_GettingStarted/01_Introduction.md",
+        "https://github.com/Ivy-Interactive/Ivy-Tendril/blob/ae5064bed7e7f313b5715219f315c71d3ed00ef2/src/Ivy.Tendril.Docs/Docs/02_Concepts/01_Plans.md",
+        "https://github.com/Ivy-Interactive/Ivy-Tendril/blob/ae5064bed7e7f313b5715219f315c71d3ed00ef2/src/Ivy.Tendril.Docs/Docs/02_Concepts/03_Lifecycle.md",
+        "https://github.com/Ivy-Interactive/Ivy-Tendril/blob/ae5064bed7e7f313b5715219f315c71d3ed00ef2/src/Ivy.Tendril.Docs/Docs/04_Apps/02_Review.md",
+        "https://github.com/Ivy-Interactive/Ivy-Tendril/blob/ae5064bed7e7f313b5715219f315c71d3ed00ef2/LICENSE"
+      ],
+      "basis": "project",
+      "reviewed": "2026-12-20",
+      "evolving": false
+    },
     "https://arxiv.org/abs/2601.03315": {
       "name": "Why LLMs Aren't Scientists Yet",
       "kind": "study",

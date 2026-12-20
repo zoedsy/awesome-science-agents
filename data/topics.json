@@ -1,0 +1,391 @@
+[
+  {
+    "slug": "ai-agents-for-scientific-discovery",
+    "reviewed": "2026-12-15",
+    "en": {
+      "title": "Which AI agents support scientific discovery?",
+      "description": "Compare scientific-agent workflows for machine-learning research, human-guided experiments, biomedicine and materials hypotheses.",
+      "answer": "Choose a scientific agent by the research task, the tools it can actually execute, and the evidence needed to accept its output. A system that runs machine-learning experiments, a biomedical tool assistant and a materials-hypothesis generator support different parts of research. The examples below are starting points from this collection, not an overall ranking.",
+      "columns": [
+        "System",
+        "Research workflow",
+        "What to verify"
+      ],
+      "selection": "Start with a small task whose inputs and success criteria you can inspect. Read the linked methods and implementation, identify the human review points, and retain the generated code, tool calls and results. Compare alternatives under the same model, data access and compute budget before extending the workflow.",
+      "questions": [
+        {
+          "question": "What makes a scientific agent different from a research chatbot?",
+          "answer": "For this guide, the useful distinction is whether the system executes a research workflow: retrieving evidence, selecting tools, running analyses or experiments, and using the results to choose a next step. A fluent explanation alone does not show that an experiment was executed. Check the implementation and its saved artifacts."
+        },
+        {
+          "question": "Which system should I read about first?",
+          "answer": "For computational experiment search and manuscript generation, start with The AI Scientist-v2. For an initial idea developed with researcher feedback, read Agent Laboratory. For biomedical tool use, inspect Biomni's supported environment. For knowledge-graph-guided materials hypotheses, inspect SciAgents. These are task-based reading suggestions, not claims that one system is universally superior."
+        },
+        {
+          "question": "Does a generated paper demonstrate a scientific discovery?",
+          "answer": "A manuscript is one output of a workflow. Assess whether the code runs, the methods support the claims, comparisons are fair and the findings survive independent checks. A computational case or a hypothesis does not automatically establish experimental validation, general reliability or usefulness in a different scientific domain."
+        }
+      ]
+    },
+    "zh": {
+      "title": "科学发现中的 AI 智能体有哪些？",
+      "description": "按机器学习研究、人类反馈、生物医学和材料假设生成，比较科学智能体的工作流与证据边界。",
+      "answer": "选择科学智能体，应先看研究任务、它能实际执行的工具，以及验收结果需要的证据。运行机器学习实验的系统、生物医学工具助手和材料假设生成器负责研究中的不同环节。下面从本库选择几个阅读起点，并不构成综合排名。",
+      "columns": [
+        "系统",
+        "研究工作流",
+        "需要核查什么"
+      ],
+      "selection": "从输入和成功条件都能检查的小任务开始。阅读对应方法和实现，明确人工复核的位置，保存生成的代码、工具调用与实验结果。在相同模型、数据访问和计算预算下比较候选系统，再扩展工作流。",
+      "questions": [
+        {
+          "question": "科学智能体与科研聊天助手有什么区别？",
+          "answer": "本指南关注系统是否执行研究流程：检索证据、选择工具、运行分析或实验，并根据结果决定下一步。流畅的文字解释本身不能证明实验已经执行，应查看实现与保存的产物。"
+        },
+        {
+          "question": "应该先读哪一个系统？",
+          "answer": "关注计算实验搜索与论文生成，可从 The AI Scientist-v2 开始；关注研究想法与人类反馈协作，可读 Agent Laboratory；关注生物医学工具调用，可检查 Biomni 支持的环境；关注知识图谱驱动的材料假设，可读 SciAgents。这些是按任务选择的阅读建议，不表示某个系统在所有方面更好。"
+        },
+        {
+          "question": "生成一篇论文就代表完成科学发现了吗？",
+          "answer": "论文是工作流的一种产物。仍需核查代码能否运行、方法是否支持结论、对照是否公平，以及结果能否通过独立检查。计算案例或假设生成不能自动证明实验验证、普遍可靠性或跨科学领域的适用性。"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "paper": "p-c29a0a8e2fd2",
+        "en": [
+          "Searches computational experiments and connects results to manuscript writing.",
+          "The paper studies machine-learning workflows and workshop submissions; inspect the executable experiments and review setting."
+        ],
+        "zh": [
+          "搜索计算实验，并将结果连接到论文写作。",
+          "论文研究机器学习工作流和研讨会投稿；需检查可执行实验与评审条件。"
+        ]
+      },
+      {
+        "paper": "p-6fff3dd2bdbd",
+        "en": [
+          "Develops a human-provided idea through literature review, experimentation and reporting, with feedback between stages.",
+          "Separate the contribution of the agent workflow from the researcher's guidance and chosen model."
+        ],
+        "zh": [
+          "从人类提供的想法开展文献阅读、实验和报告，在阶段之间接收反馈。",
+          "区分智能体工作流、人类指导与所选模型各自的贡献。"
+        ]
+      },
+      {
+        "paper": "p-2262f9c6dce8",
+        "en": [
+          "Combines biomedical tools, data resources and code execution.",
+          "Check tool availability and task-specific validation; broad tool coverage is not a universal completion guarantee."
+        ],
+        "zh": [
+          "组合生物医学工具、数据资源和代码执行。",
+          "核对工具可用性与具体任务验证；工具覆盖广不等于所有任务都能可靠完成。"
+        ]
+      },
+      {
+        "paper": "p-d3b17604b968",
+        "en": [
+          "Uses scientific knowledge graphs and collaborating agents to formulate materials hypotheses.",
+          "Distinguish a supported hypothesis and reasoning trace from experimental confirmation."
+        ],
+        "zh": [
+          "借助科学知识图谱和协作智能体提出材料假设。",
+          "区分有依据的假设、推理过程与实验确认。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "The AI Scientist-v2 — original paper",
+        "url": "https://arxiv.org/abs/2504.08066"
+      },
+      {
+        "label": "Agent Laboratory — original paper",
+        "url": "https://arxiv.org/abs/2501.04227"
+      },
+      {
+        "label": "Biomni — official project",
+        "url": "https://biomni.stanford.edu/"
+      },
+      {
+        "label": "SciAgents — official implementation",
+        "url": "https://github.com/lamm-mit/SciAgentsDiscovery"
+      }
+    ]
+  },
+  {
+    "slug": "scientific-agent-benchmarks",
+    "reviewed": "2026-12-15",
+    "en": {
+      "title": "MLE-bench vs ScienceAgentBench vs PaperBench",
+      "description": "Compare the tasks, outputs and evaluation scope of three benchmarks for scientific and machine-learning agents.",
+      "answer": "Use MLE-bench to study machine-learning engineering on Kaggle competitions, ScienceAgentBench to study individual scientific data-analysis tasks, and PaperBench to study whole-paper replication. Their scores measure different units of work. They should not be combined into a single ranking without a shared evaluation design.",
+      "columns": [
+        "Benchmark",
+        "Task and expected output",
+        "Evaluation scope"
+      ],
+      "selection": "Choose the benchmark that matches your claim, then hold model access, tools, wall-clock time, compute and retry budget constant. Record the dataset revision, split and grading configuration. Report execution failures and costs alongside the headline result, and distinguish successful execution from scientific correctness.",
+      "questions": [
+        {
+          "question": "How are the three benchmarks different?",
+          "answer": "MLE-bench contains 75 Kaggle competitions and compares engineering performance with historical competition results. ScienceAgentBench contains 102 tasks derived from 44 publications in four disciplines, targeting self-contained Python programs. PaperBench covers replication of 20 ICML 2024 papers using author-informed rubrics with 8,316 gradable subtasks. Task size, grading and resource needs differ."
+        },
+        {
+          "question": "Can I compare their percentages directly?",
+          "answer": "No. A competition medal threshold, a scientific-task success measure and a weighted replication score have different denominators and meanings. Compare systems within a documented benchmark configuration; use multiple benchmarks to describe complementary capabilities rather than averaging their raw percentages."
+        },
+        {
+          "question": "Which version should I report?",
+          "answer": "Pin the benchmark code and data used in the experiment. ScienceAgentBench's maintainers announced a verified split and updated artifacts on 2026-04-30 to reduce false negatives; record whether those were used. For every benchmark, preserve the model and agent configuration, execution limits, grading settings and contamination controls."
+        },
+        {
+          "question": "Does passing establish autonomous scientific discovery?",
+          "answer": "These benchmarks test selected engineering, analysis or replication capabilities. They do not by themselves establish novelty, reproducibility beyond the tested tasks, safe laboratory operation or the ability to sustain an independent research agenda. State the capability actually measured."
+        }
+      ]
+    },
+    "zh": {
+      "title": "MLE-bench、ScienceAgentBench 与 PaperBench 有什么区别？",
+      "description": "比较三类科研与机器学习智能体基准的任务、输出、评分含义和适用范围。",
+      "answer": "研究 Kaggle 竞赛中的机器学习工程能力，可用 MLE-bench；研究单个科学数据分析任务，可用 ScienceAgentBench；研究整篇论文的复现，可用 PaperBench。它们测量的工作单元不同，缺少统一评测设计时，不应合并为一个综合排名。",
+      "columns": [
+        "基准",
+        "任务与预期输出",
+        "评估范围"
+      ],
+      "selection": "先选择与研究声明匹配的基准，再固定模型访问、工具、运行时间、算力和重试预算。记录数据版本、划分与评分设置，同时报告执行失败和成本，并区分程序执行成功与科学正确性。",
+      "questions": [
+        {
+          "question": "三个基准的主要区别是什么？",
+          "answer": "MLE-bench 包含 75 个 Kaggle 竞赛，以历史竞赛结果衡量工程表现。ScienceAgentBench 从四个学科的 44 篇论文提取 102 个任务，要求生成可独立执行的 Python 程序。PaperBench 覆盖 20 篇 ICML 2024 论文的复现，采用作者参与制定的量规，共有 8,316 个可评分子任务。三者的任务规模、评分方式与资源需求不同。"
+        },
+        {
+          "question": "可以直接比较它们的百分比吗？",
+          "answer": "不可以。竞赛奖牌门槛、科学任务成功指标和加权复现分数的分母与含义不同。应在有记录的同一基准配置内比较系统，用多个基准刻画互补能力，而不是直接平均各自百分比。"
+        },
+        {
+          "question": "实验应该报告哪个版本？",
+          "answer": "固定实验所用的基准代码和数据版本。ScienceAgentBench 维护者于 2026-04-30 发布 verified 划分及更新后的产物以减少评估假阴性，应注明是否采用。所有基准都应保存模型、智能体配置、执行限制、评分设置和污染控制措施。"
+        },
+        {
+          "question": "通过这些基准就证明自主科学发现了吗？",
+          "answer": "这些基准检验部分工程、分析或复现能力，本身不能证明研究的新颖性、测试任务之外的可复现性、安全的实验室操作，或持续独立研究的能力。结论应限定于实际测量的能力。"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "paper": "p-eff8450fef3f",
+        "en": [
+          "75 Kaggle competitions; prepare data, train models and produce competition submissions.",
+          "Engineering performance relative to historical competition leaderboards; sensitive to runtime and compute budget."
+        ],
+        "zh": [
+          "75 个 Kaggle 竞赛；准备数据、训练模型并提交预测。",
+          "相对于历史竞赛排行榜的工程表现；受运行时间和算力预算影响。"
+        ]
+      },
+      {
+        "paper": "p-171cfc96b2d2",
+        "en": [
+          "102 scientific tasks from 44 papers; generate a self-contained Python program for each task.",
+          "Checks generated programs, scientific outputs and costs; inspect the selected dataset split and evaluator version."
+        ],
+        "zh": [
+          "从 44 篇论文提取 102 个科学任务；每个任务生成可独立执行的 Python 程序。",
+          "检查程序、科学输出与成本；需核对数据划分和评估器版本。"
+        ]
+      },
+      {
+        "paper": "p-3b977afec0d1",
+        "en": [
+          "Replicate 20 ICML 2024 papers through code and executable experiments.",
+          "Author-informed replication rubrics with 8,316 gradable subtasks; a replication score is not a count of novel discoveries."
+        ],
+        "zh": [
+          "通过代码与可执行实验复现 20 篇 ICML 2024 论文。",
+          "作者参与制定的复现量规含 8,316 个可评分子任务；复现分数不等于新发现数量。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "MLE-bench — original paper and evaluation setting",
+        "url": "https://arxiv.org/abs/2410.07095"
+      },
+      {
+        "label": "ScienceAgentBench — original paper",
+        "url": "https://arxiv.org/abs/2410.05080"
+      },
+      {
+        "label": "ScienceAgentBench — verified-split release notes",
+        "url": "https://github.com/OSU-NLP-Group/ScienceAgentBench#updates"
+      },
+      {
+        "label": "PaperBench — original paper and rubric design",
+        "url": "https://arxiv.org/abs/2504.01848"
+      }
+    ]
+  },
+  {
+    "slug": "self-evolving-scientific-agents",
+    "reviewed": "2026-12-15",
+    "en": {
+      "title": "Self-evolving scientific agents: memory, tools and training",
+      "description": "Distinguish persistent memory, learned skills, tool acquisition, program evolution, test-time training and changes to the improvement procedure.",
+      "answer": "Ask what changes, what feedback drives the change and where the benefit persists. Memory and reusable skills can improve an agent without updating model weights. Test-time training updates parameters for a particular problem. Program evolution changes candidate code, while recursive improvement additionally concerns changes to the procedure that produces future improvements.",
+      "columns": [
+        "Example",
+        "What changes",
+        "What the evidence can support"
+      ],
+      "selection": "Build a comparison around the mutable component and the evaluation setting. Freeze the starting model and resource budget, specify whether experience can cross task boundaries, and evaluate held-out tasks and retention when claiming continual improvement. Separate a better answer to the current problem from an improved process that transfers.",
+      "questions": [
+        {
+          "question": "Does self-evolution always mean model training?",
+          "answer": "No. Retained facts, executable skills, tool-selection structures and candidate programs can change while the underlying language model remains frozen. Identify the stored artifact and show how later runs use it. Reserve claims about parameter learning for systems that actually update model weights."
+        },
+        {
+          "question": "How does test-time learning differ from lifelong learning?",
+          "answer": "TTT-Discover optimizes for a strong solution to the current test problem using reinforcement learning during that problem. Lifelong claims require additional evidence across a sequence of tasks, such as retention of earlier capabilities, transfer and forgetting measurements. Improvement within one problem alone does not provide that evidence."
+        },
+        {
+          "question": "What makes an improvement recursive?",
+          "answer": "Inspect whether the mechanism that proposes, evaluates or applies improvements can itself change. Hyperagents places the task agent and meta-agent in an editable program. A fixed search loop that improves candidate solutions and an editable improvement procedure support different claims; both still need evaluation within their demonstrated scope."
+        },
+        {
+          "question": "What should a convincing evaluation include?",
+          "answer": "State the changed component, feedback signal, retained state and training budget. Compare with a version that cannot retain or modify that component. For cross-task claims, evaluate transfer and forgetting on tasks not used for optimization. Preserve execution records so improvements can be traced to specific changes."
+        }
+      ]
+    },
+    "zh": {
+      "title": "自我演化科学智能体：记忆、工具与模型训练",
+      "description": "区分持久记忆、可复用技能、工具获取、程序演化、测试时训练与改进机制本身的变化。",
+      "answer": "先问改变了什么、变化由什么反馈驱动，以及收益能保留到哪里。记忆和可复用技能可以在不更新模型权重的情况下改进智能体；测试时训练针对当前问题更新参数；程序演化改变候选代码，而递归改进还涉及产生后续改进的机制本身。",
+      "columns": [
+        "代表工作",
+        "什么发生变化",
+        "证据支持的范围"
+      ],
+      "selection": "围绕可改变的组件与评估场景设计比较。固定起始模型和资源预算，明确经验是否允许跨任务使用；声称持续改进时，应评估未见任务与能力保留。区分当前问题解得更好，与改进过程本身变得更好并能迁移。",
+      "questions": [
+        {
+          "question": "自我演化一定意味着训练模型吗？",
+          "answer": "不一定。保留的事实、可执行技能、工具选择结构和候选程序都可以变化，而底层语言模型保持冻结。应明确保存了什么产物，以及后续运行怎样使用它；只有实际更新权重的系统，才支持参数学习的说法。"
+        },
+        {
+          "question": "测试时学习与终身学习有什么区别？",
+          "answer": "TTT-Discover 在当前测试问题上进行强化学习，以找到该问题的优质解。终身学习的主张还需要跨任务序列的证据，包括旧能力保留、迁移和遗忘测量。单个问题内表现提升，并不能单独提供这些证据。"
+        },
+        {
+          "question": "怎样的改进才涉及递归？",
+          "answer": "检查提出、评价或应用改进的机制是否也能变化。Hyperagents 将任务智能体和元智能体放进可编辑程序中。固定搜索循环改进候选解，与改进过程本身可编辑，支持不同层次的主张；两者仍应受各自已验证范围约束。"
+        },
+        {
+          "question": "有说服力的评估应该包括什么？",
+          "answer": "说明改变的组件、反馈信号、保留状态和训练预算，并与不能保留或修改该组件的版本比较。跨任务主张应评估未参与优化任务上的迁移与遗忘，保留执行记录，使收益能追溯到具体变化。"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "paper": "p-5db24735609a",
+        "en": [
+          "Structured facts, executable skills and failure guards persist across sessions.",
+          "Materials workflows with retained external memory; model-weight updates are not required."
+        ],
+        "zh": [
+          "结构化事实、可执行技能与失败检查跨会话保留。",
+          "材料工作流中的外部记忆复用；不要求更新模型权重。"
+        ]
+      },
+      {
+        "paper": "p-df048cd966f2",
+        "en": [
+          "Reusable hypothesis-generation and testing skills learned from stage-specific feedback.",
+          "Scientific hypothesis tasks with no foundation-model fine-tuning."
+        ],
+        "zh": [
+          "按阶段反馈学习可复用的假设生成与测试技能。",
+          "科学假设任务；不微调基础模型。"
+        ]
+      },
+      {
+        "paper": "p-fd6616bdde03",
+        "en": [
+          "Tool graphs, skills and experience support acquisition of new tools.",
+          "Dynamic scientific tool use; inspect acquisition, integration and retention separately."
+        ],
+        "zh": [
+          "工具图谱、技能与经验支持新工具获取。",
+          "动态科学工具使用；应分别检查获取、整合和保留能力。"
+        ]
+      },
+      {
+        "paper": "p-0551ab86adc7",
+        "en": [
+          "Candidate programs are proposed, executed and selected under evaluators.",
+          "Mathematical and computational optimization with frozen language models."
+        ],
+        "zh": [
+          "候选程序被提出、执行，并由评估器筛选。",
+          "冻结语言模型下的数学与计算优化。"
+        ]
+      },
+      {
+        "paper": "p-d907959c4301",
+        "en": [
+          "Model parameters change through reinforcement learning on the current test problem.",
+          "Improved solutions for evaluated problems; lifelong retention needs a separate evaluation."
+        ],
+        "zh": [
+          "在当前测试问题上通过强化学习更新模型参数。",
+          "已评估问题的解质量提升；终身能力保留需要另外评测。"
+        ]
+      },
+      {
+        "paper": "p-33837cec00c6",
+        "en": [
+          "An editable program contains both the task agent and the meta-level improvement procedure.",
+          "Studies meta-level changes and transfer across evaluated computational domains."
+        ],
+        "zh": [
+          "同一可编辑程序包含任务智能体与元层面的改进过程。",
+          "研究元层面变化及其在已评估计算领域间的迁移。"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Materials memory — original paper",
+        "url": "https://arxiv.org/abs/2608.11224"
+      },
+      {
+        "label": "HypoForge — original paper",
+        "url": "https://arxiv.org/abs/2608.25770"
+      },
+      {
+        "label": "SciToolAgent-Evo — original paper",
+        "url": "https://arxiv.org/abs/2607.28692"
+      },
+      {
+        "label": "AlphaEvolve — original paper",
+        "url": "https://arxiv.org/abs/2506.13131"
+      },
+      {
+        "label": "TTT-Discover — original paper",
+        "url": "https://arxiv.org/abs/2601.16175"
+      },
+      {
+        "label": "Hyperagents — original paper",
+        "url": "https://arxiv.org/abs/2603.19461"
+      }
+    ]
+  }
+]

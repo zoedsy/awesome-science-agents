@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: >-
+  If this collection or the Science Agent Atlas supports your research,
+  please cite the repository using this metadata. Cite the original papers
+  and software separately when using their ideas, results, or implementations.
+type: software
+title: "Awesome-Science-Agents: Science Agent Atlas"
+authors:
+  - name: Awesome-Science-Agents contributors
+    website: https://github.com/zoedsy/awesome-science-agents/graphs/contributors
+abstract: >-
+  A continuously updated collection of papers, tools, and platforms on AI
+  agents for scientific discovery, with an interactive bilingual atlas and
+  detailed reading guides spanning general science, self-evolving agents,
+  benchmarks, physical sciences, life sciences, and social-science simulation.
+# Date of the collection's initial release, not the latest catalog update.
+date-released: 2024-11-05
+repository-code: https://github.com/zoedsy/awesome-science-agents
+url: https://github.com/zoedsy/awesome-science-agents
+keywords:
+  - AI agents
+  - scientific discovery
+  - literature collection
+  - interactive atlas

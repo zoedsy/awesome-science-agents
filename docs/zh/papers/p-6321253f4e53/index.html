@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#126c54">
+<title>Jacobian：方法、证据与局限 | Science Agent Atlas</title>
+<meta name="description" content="让科学智能体复用可检查的数学操作。">
+<link rel="canonical" href="https://zoedsy.github.io/awesome-science-agents/zh/papers/p-6321253f4e53/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Jacobian：方法、证据与局限">
+<meta property="og:description" content="让科学智能体复用可检查的数学操作。">
+<meta property="og:url" content="https://zoedsy.github.io/awesome-science-agents/zh/papers/p-6321253f4e53/">
+<meta property="og:site_name" content="Science Agent Atlas">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://zoedsy.github.io/awesome-science-agents/assets/atlas-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jacobian：方法、证据与局限">
+<meta name="twitter:description" content="让科学智能体复用可检查的数学操作。">
+<meta name="twitter:image" content="https://zoedsy.github.io/awesome-science-agents/assets/atlas-preview.png">
+<link rel="alternate" hreflang="en" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-6321253f4e53/">
+<link rel="alternate" hreflang="zh" href="https://zoedsy.github.io/awesome-science-agents/zh/papers/p-6321253f4e53/">
+<link rel="alternate" hreflang="x-default" href="https://zoedsy.github.io/awesome-science-agents/en/papers/p-6321253f4e53/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://zoedsy.github.io/awesome-science-agents/#contributors", "name": "Awesome-Science-Agents contributors", "url": "https://github.com/zoedsy/awesome-science-agents"}, {"@type": "WebSite", "@id": "https://zoedsy.github.io/awesome-science-agents/#website", "name": "Science Agent Atlas", "url": "https://zoedsy.github.io/awesome-science-agents/", "inLanguage": ["en", "zh"], "publisher": {"@id": "https://zoedsy.github.io/awesome-science-agents/#contributors"}}, {"@type": "Article", "@id": "https://zoedsy.github.io/awesome-science-agents/zh/papers/p-6321253f4e53/#page", "url": "https://zoedsy.github.io/awesome-science-agents/zh/papers/p-6321253f4e53/", "name": "Jacobian：方法、证据与局限", "description": "让科学智能体复用可检查的数学操作。", "inLanguage": "zh-CN", "dateModified": "2026-12-15", "isPartOf": {"@id": "https://zoedsy.github.io/awesome-science-agents/#website"}, "publisher": {"@id": "https://zoedsy.github.io/awesome-science-agents/#contributors"}, "headline": "Jacobian：方法、证据与局限", "author": {"@id": "https://zoedsy.github.io/awesome-science-agents/#contributors"}, "datePublished": "2026-12-15", "mainEntityOfPage": "https://zoedsy.github.io/awesome-science-agents/zh/papers/p-6321253f4e53/", "citation": ["https://github.com/morluto/jacobian"]}]}</script>
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/guide.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳至正文</a>
+<header class="site-header"><a class="brand" href="../../../">SCIENCE AGENT <strong>ATLAS</strong></a><nav aria-label="Navigation"><a href="../../">完整导读目录</a> <a href="../../../?lang=zh">交互图谱</a> <a href="https://github.com/zoedsy/awesome-science-agents">GitHub</a></nav><nav class="languages" aria-label="Language"><a href="../../../en/papers/p-6321253f4e53/" lang="en" hreflang="en">EN</a> <a href="./" lang="zh" hreflang="zh" aria-current="page">中文</a></nav></header>
+<main id="main"><article><header class="page-hero"><p class="eyebrow">论文与工具导读</p><h1>Jacobian</h1><p class="subtitle">Jacobian: Composable mathematics for agent-driven research experiments</p><p class="meta">文库标注月份: 2026-07 · 资料核对: <time datetime="2026-09-12">2026-09-12</time></p><p class="source-links"><a href="https://github.com/morluto/jacobian">代码</a> · <a href="https://github.com/morluto/jacobian">project</a></p></header><div class="lead"><p>让科学智能体复用可检查的数学操作。</p></div><section id="takeaways"><h2>关键要点</h2><ul><li>Jacobian 把可检查的数学操作做成工具；使用时要关注适用条件和执行结果。</li></ul></section><section id="overview"><h2>方法概览</h2><p>提供带类型与条件约束的数学原语，供智能体搜索、组合和执行。</p><p>官方代码工具；这里没有单独的论文实验结果。</p></section><section id="context"><h2>具体研究场景</h2><p>Jacobian 处理的是研究 agent 经常遇到的一步：已经知道想做哪类数学操作，却不能只相信语言模型心算出的答案。它把数学能力拆成可以查找、执行和组合的工具，供模型在推理过程中调用。这个条目是软件项目，因此应按工具接口和可检查的输出理解。</p></section><section id="steps"><h2>方法与分析过程</h2><ol><li>先用 math.find 描述需要的数学操作，或查看某个操作的精确契约；契约说明输入类型、适用条件以及结果能保证什么。</li><li>再用 math.run 执行选中的操作。输出保留类型信息，并明确区分精确结果、近似结果和存在不确定性的结果，便于后续步骤继续使用。</li><li>agent 根据结果选择下一步，把多个小操作组合成解决方案。Python、CLI 和 MCP 提供不同接入方式，具体的证明策略和停止时机仍由调用方决定。</li></ol></section><section id="evidence"><h2>依据、结果与解读</h2><p>项目提出的核心设计是：每个操作只建立一个明确的数学后置条件，也就是执行结束后可以依赖的性质。这样，一个操作既能单独验证，也能成为更复杂推理的积木。</p><p>公开说明主要展示接口和设计约定，没有在这个条目中给出独立论文式的任务成功率、基线或统计比较。因此，能调用工具与能可靠完成整道数学研究题，是两个需要分别验证的层次。</p></section><section id="visual"><h2>图表导读</h2><p>此条目没有选取论文图表。阅读项目示例时，可以把一次调用画成“需要的性质 → 输入与前提 → 执行结果 → 下一步可用的保证”；重点检查近似性和适用条件有没有在组合时丢失。</p></section><section id="limitations"><h2>适用边界</h2><p>可借鉴的是让数学工具说明自己保证什么，而不只是返回一个数字。局限也在这里：窄操作的正确性不能自动证明整个 agent 的推理正确；选错操作、忽略前提或过早停止，仍会使最终结论出错。</p></section><section id="sources"><h2>来源与署名</h2><p>本页由 Awesome-Science-Agents contributors 整理，是对所链接作品的编辑导读，并非原论文或独立复现实验。</p><p>原始作品作者: 公开资料未明确列出</p><p>来源列明的机构: 公开资料未明确列出</p><a href="https://github.com/morluto/jacobian">原始来源</a><ol class="source-list"><li><a href="https://github.com/morluto/jacobian">https://github.com/morluto/jacobian</a></li></ol></section><section id="related"><h2>继续阅读</h2><ul><li><a href="../p-44642b89db5f/">TheoremOS</a></li><li><a href="../p-6df4799500be/">Agon</a></li><li><a href="../p-1be3a413ddaa/">Autonomous Research: What&#x27;s Missing?</a></li></ul></section></article></main>
+<footer><strong>Awesome-Science-Agents contributors</strong><p>本页由 Awesome-Science-Agents contributors 整理，是对所链接作品的编辑导读，并非原论文或独立复现实验。</p><a href="https://github.com/zoedsy/awesome-science-agents#citation">Citation</a> · <a href="../../../sitemap.xml">Sitemap</a> · <a href="https://github.com/zoedsy/awesome-science-agents/blob/main/LICENSE">License</a></footer>
+</body>
+</html>

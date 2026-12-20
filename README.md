@@ -141,6 +141,8 @@ See the [reading guide](docs/self-evolving-science.md) for mechanisms, scientifi
 
 [2026-12] ![LLM-Tool](https://img.shields.io/badge/LLM--Tool-1f6feb) ![Framework](https://img.shields.io/badge/Framework-1f6feb) "Epistemic Verify: Statistical consistency and evaluation-harness auditing tools with an MCP server." pjrpjr. (code-only release). [code](https://github.com/pjrpjr/academic-sota-falsifier-viral-engine) | [website](https://pjrpjr.github.io/epistemic-clearing-desk/#precheck)
 
+[2026-12] ![Benchmark](https://img.shields.io/badge/Benchmark-1f6feb) ![LLM-Tool](https://img.shields.io/badge/LLM--Tool-1f6feb) "OpenSciLang for scientific counterexamples and independent paper audits." OpenSciLang contributors. (code-only release). [code](https://github.com/Ephemeral6/OpenSciLang) | [project](https://ephemeral6.github.io/OpenSciLang/research.html?lang=en#mixed-samples)
+
 [2026-08] ![Benchmark](https://img.shields.io/badge/Benchmark-1f6feb) "AI4AI-Bench: Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement." Yizhe Chi et al. arXiv 2026. [paper](https://arxiv.org/abs/2608.20318)
 
 [2026-03] ![Benchmark](https://img.shields.io/badge/Benchmark-1f6feb) "ResearchClawBench" (code-only release). [code](https://github.com/InternScience/ResearchClawBench) | [website](https://internscience.github.io/ResearchClawBench-Home/)

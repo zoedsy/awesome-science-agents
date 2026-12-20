@@ -1,6 +1,38 @@
 {
   "reviewed": "2026-12-19",
   "entries": {
+    "https://doi.org/10.20944/preprints202603.1329.v1": {
+      "name": "The AutoResearch Moment",
+      "kind": "perspective",
+      "methods": [
+        "evaluation"
+      ],
+      "zh": {
+        "problem": "当智能体能够廉价地生成并执行大量实验分支时，自动化研究中应当由人负责评审和签发的究竟是什么？",
+        "method": "以 Karpathy 的 AutoResearch 为案例，把研究项目拆成目标、程序边界、搜索执行、证据政策、预算、验证和发布规则，论证人的角色从“实验者”转向“研究主管”，问责单位从一次成功运行转向一个可被接受的论断（claim governance）。",
+        "evaluation": "立场论文：依据现有自动化研究基准与公开系统的文献论证，并提出“研究主管材料包”；没有新实验，也未实证该材料包能改善评审结果。"
+      },
+      "en": {
+        "problem": "When agents can cheaply generate and run many experimental branches, what must humans still govern, review and sign off in automated research?",
+        "method": "Uses Karpathy's AutoResearch as a case to separate objective, program boundary, search/execution, evidence policy, budget, verification and release rule, arguing that the human role moves from experimenter to research director and that accountability shifts from a successful run to an admissible claim (claim governance).",
+        "evaluation": "A position paper grounded in the automated-research benchmark and systems literature that proposes a research-director artifact bundle; it reports no new experiments and does not show empirically that the bundle improves review outcomes."
+      },
+      "authors": [
+        "He, Chaoyue",
+        "Zhou, Xin",
+        "Wang, Di",
+        "Xu, Hong",
+        "Liu, Wei",
+        "Miao, Chunyan"
+      ],
+      "sourceTitle": "The AutoResearch Moment: From Experimenter to Research Director",
+      "sources": [
+        "https://doi.org/10.20944/preprints202603.1329.v1"
+      ],
+      "basis": "paper",
+      "reviewed": "2026-12-16",
+      "evolving": false
+    },
     "https://arxiv.org/abs/2612.04093": {
       "name": "Bench-DoReMi",
       "kind": "benchmark",

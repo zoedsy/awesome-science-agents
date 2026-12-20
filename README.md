@@ -73,6 +73,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md#tag-taxonomy) for tag definitions.
 
 [2026-06] ![Survey](https://img.shields.io/badge/Survey-1f6feb) "What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification." Xingyu Ren et al. Technical report 2026. [paper](https://haizhaoyang.github.io/research/autoresearch-survey.html)
 
+[2026-03] ![Survey](https://img.shields.io/badge/Survey-1f6feb) "The AutoResearch Moment: From Experimenter to Research Director." Chaoyue He et al. Preprints.org 2026. [paper](https://doi.org/10.20944/preprints202603.1329.v1)
+
 [2026-01] ![Survey](https://img.shields.io/badge/Survey-1f6feb) "Why LLMs Aren't Scientists Yet: Lessons from Four Autonomous Research Attempts." Dhruv Trehan and Paras Chopra. arXiv 2026. [paper](https://arxiv.org/abs/2601.03315)
 
 [2025-11] ![Multi-Agent](https://img.shields.io/badge/Multi--Agent-1f6feb) ![Platform](https://img.shields.io/badge/Platform-1f6feb) "Kosmos: An AI Scientist for Autonomous Discovery." Ludovico Mitchener et al. (FutureHouse / Edison Scientific). arXiv 2025. [paper](https://arxiv.org/abs/2511.02824) | [platform](https://edisonscientific.com/)

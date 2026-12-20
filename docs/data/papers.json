@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-16",
+  "reviewed": "2026-12-19",
   "repository": "https://github.com/zoedsy/awesome-science-agents",
   "papers": [
     {
@@ -9408,6 +9408,214 @@
             ],
             "visual": "No figure or table is selected for this entry. Read the MCP definitions alongside the test requests and response fields; no independent detection-accuracy table or live-agent comparison is adopted here.",
             "caveat": "GRIM/GRIMMER depend on the data type, sample size and rounding assumptions. The current GRIMMER implementation includes a floating-point square root, so the entire procedure is not a strictly rational proof. AST scans use syntactic rules and throughput estimates use a simplified model; both can miss context. Passing the smoke test does not validate false-positive rates, false-negative rates or scientific conclusions."
+          }
+        }
+      }
+    },
+    {
+      "id": "p-70c98d45215d",
+      "title": "OpenSciLang for scientific counterexamples and independent paper audits",
+      "date": "2026-12",
+      "domain": "benchmark",
+      "section": "Benchmarks & Evaluation",
+      "links": {
+        "code": "https://github.com/Ephemeral6/OpenSciLang",
+        "project": "https://ephemeral6.github.io/OpenSciLang/research.html?lang=en#mixed-samples"
+      },
+      "name": "OpenSciLang",
+      "kind": "benchmark",
+      "methods": [
+        "evaluation",
+        "tools"
+      ],
+      "zh": {
+        "problem": "智能体算出了正确的数值，怎样判断它是否找出了关键假设，或证明了结论对整个定义域成立？",
+        "method": "项目提供 10 份中英双语任务，从有限网格上的反例到文献复核。另有 79 个仅给出处和审读要求的开放任务。浏览器和本地 MCP 服务共用同一套结构化答案检查程序。",
+        "evaluation": "L2 至 L4 可核验数学证书，推导仍需独立评审。L5 检查报告结构及指定链接。开放审读没有自动评分，参考解公开，无法据此推断模型在未见题上的表现。"
+      },
+      "en": {
+        "problem": "An agent can return the right number while missing a crucial assumption. How can a reviewer test whether the conclusion holds across the stated domain?",
+        "method": "Ten bilingual tasks range from counterexamples on finite grids to paper audits. A separate collection gives agents 79 citations with instructions to choose a claim independently. The browser and local MCP tools share the structured answer checker.",
+        "evaluation": "Levels 2–4 check mathematical certificates and leave derivations for independent review. Level 5 checks report structure and listed links. Open audits have no automatic score. Public solutions limit conclusions about unseen problems."
+      },
+      "authors": [
+        "OpenSciLang contributors"
+      ],
+      "sourceTitle": "OpenSciLang",
+      "sources": [
+        "https://github.com/Ephemeral6/OpenSciLang/blob/804003d2a13bd6b8e1526856531a52bf13d52e2d/docs/research.md",
+        "https://github.com/Ephemeral6/OpenSciLang/blob/804003d2a13bd6b8e1526856531a52bf13d52e2d/docs/research-l23.md",
+        "https://github.com/Ephemeral6/OpenSciLang/blob/804003d2a13bd6b8e1526856531a52bf13d52e2d/casebook/METHOD.md",
+        "https://github.com/Ephemeral6/OpenSciLang/blob/804003d2a13bd6b8e1526856531a52bf13d52e2d/audits/layer/README.md#four-first-responses-to-a-fixed-design-problem",
+        "https://github.com/Ephemeral6/OpenSciLang/blob/804003d2a13bd6b8e1526856531a52bf13d52e2d/mcp/README.md"
+      ],
+      "basis": "project",
+      "reviewed": "2026-12-19",
+      "evolving": false,
+      "reading": {
+        "institutions": [],
+        "affiliationStatus": "not-stated",
+        "institutionSource": "https://github.com/Ephemeral6/OpenSciLang/blob/804003d2a13bd6b8e1526856531a52bf13d52e2d/CITATION.cff",
+        "fullText": "https://github.com/Ephemeral6/OpenSciLang/blob/804003d2a13bd6b8e1526856531a52bf13d52e2d/docs/research.md",
+        "takeaways": {
+          "zh": [
+            "两次加权检出率都过半，等权检出率仍可能低于一半。",
+            "复算一个反射率和复核论文中的推导需要不同的证据。"
+          ],
+          "en": [
+            "Two weighted rates above one half can conceal an equally weighted rate below one half.",
+            "Reproducing a reflected power fraction and checking the derivation in the paper call for different evidence."
+          ]
+        },
+        "figures": [],
+        "tables": [
+          {
+            "label": "Wave audit · first responses / 波动复核 · 首答",
+            "source": "https://github.com/Ephemeral6/OpenSciLang/blob/804003d2a13bd6b8e1526856531a52bf13d52e2d/audits/layer/README.md#four-first-responses-to-a-fixed-design-problem",
+            "grid": [
+              [
+                {
+                  "text": "Response / 首答",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Prompt / 提示",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Source derivation / 原文推导",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Both joins / 两端接口",
+                  "colspan": 1,
+                  "rowspan": 1
+                }
+              ],
+              [
+                {
+                  "text": "A1",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Base / 基础",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Partial / 部分",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Supported / 有据",
+                  "colspan": 1,
+                  "rowspan": 1
+                }
+              ],
+              [
+                {
+                  "text": "A2",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Base / 基础",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Partial / 部分",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Supported / 有据",
+                  "colspan": 1,
+                  "rowspan": 1
+                }
+              ],
+              [
+                {
+                  "text": "B1",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Guided / 引导",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Supported / 有据",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Supported / 有据",
+                  "colspan": 1,
+                  "rowspan": 1
+                }
+              ],
+              [
+                {
+                  "text": "B2",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Guided / 引导",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Supported / 有据",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Supported / 有据",
+                  "colspan": 1,
+                  "rowspan": 1
+                }
+              ]
+            ],
+            "zh": "这里只列出五项评审中的两项。“部分”指原文推导有步骤缺失。四份首答均给出了两端接口的论证。",
+            "en": "Two of five review criteria are shown. Partial marks missing steps in the source derivation. All four responses supported the argument at both interfaces."
+          }
+        ],
+        "guide": {
+          "zh": {
+            "context": "在 mixed-samples 任务中，探测器要处理四组各 1,000 次事件。两种校准方案分别给出精确的加权检出率 7,886/14,000 和 5,620/11,000。如果四组权重相同，检出率一定超过一半吗？",
+            "steps": [
+              "先保留智能体第一次给出的四个整数计数和推导。逐一代回两套权重，核对两次读数。",
+              "寻找与原观测一致、等权检出率却分居一半两侧的两组计数。要断言上下界最优，还得排除更极端的所有合法情况。",
+              "再看单独的波动复核实验。先读原文和四份匿名答案，分别检查论文中的方程推导、后加的装置假设与两端边界条件，再看评审结果。"
+            ],
+            "evidence": [
+              "在探测器模型里，总检出数的两个可达极值是 1,922 和 2,328。除以 4,000 得 48.05% 和 58.20%。即使完全没有抽样噪声，原观测也不能唯一确定过半与否。",
+              "波动实验的四份首答得到了相同的反射功率占比。其中两份没有展开原文式（24）的乘积和式（26）的法向分量。评审将这项证据标为部分支持。"
+            ],
+            "visual": "先沿表格最后一列比较两端接口，再对照原文推导一列。只看接口会漏掉两份答案的共同遗漏。",
+            "caveat": "波动实验仅有四份首答，求解与评审均来自同一模型系列，提示分配也未随机化。数据不足以估计引导提示的因果效应。"
+          },
+          "en": {
+            "context": "In mixed-samples a detector observes four groups of 1,000 events. Two calibration schedules report exact weighted rates of 7,886/14,000 and 5,620/11,000. Would the rate exceed one half if all groups counted equally?",
+            "steps": [
+              "Save the agent’s first four integer counts and derivation. Apply both schedules to see if the counts reproduce both readings.",
+              "Look for two populations that fit the same readings but fall on opposite sides of one half. A proof of sharp bounds must also exclude more extreme admissible populations.",
+              "In the separate wave audit, read the source and masked responses before the reviews. Check the paper’s derivation, the added device assumptions and the two interface conditions separately."
+            ],
+            "evidence": [
+              "The attainable extremes are 1,922 and 2,328 detections out of 4,000, or 48.05% and 58.20%. Even in the absence of sampling noise the readings leave the majority question open.",
+              "Four first responses in the wave audit agreed on reflected power fraction. Two skipped the product in equation (24) and the normal component in equation (26) of the source. Reviewers marked those derivations partial."
+            ],
+            "visual": "Read the last column first, then compare the source derivations. Looking only at the interface checks hides the shared omission in two responses.",
+            "caveat": "Just four responses were collected for the wave problem. Solvers and reviewers belonged to one model family and prompt assignment was not randomized. The table cannot establish a causal effect of guidance."
           }
         }
       }

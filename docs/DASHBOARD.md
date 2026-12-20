@@ -107,16 +107,17 @@ unmanaged files. CI rejects missing, changed or obsolete generated pages.
   Twelve PDF-only figures and tables are cropped locally, with provenance recorded in
   `docs/assets/paper-figures/README.md`. Tables retain original numerical values
   and labels, omitting bibliographic citation markers.
-- All 107 entries include complete Chinese and English reading guides. These
+- All 108 entries include complete Chinese and English reading guides. These
   expand on the brief catalog summaries; numerical claims retain their evaluation
   setting and original-source links. The current snapshot includes figures for 101 entries, selected
-  tables for 49, and identified institutions or project teams for 103. Jacobian,
+  tables for 50, and identified institutions or project teams for 103. Jacobian,
   ResearchClawBench and The AutoResearch Moment have no selected figures; MARS currently
   links to its original publication because a usable figure was not retrieved.
   Materials Simulation Skills has no selected figures or explicitly stated institution in its checked sources.
   Epistemic Verify likewise has no selected figures or stated institutional affiliation;
   its guide records the MCP smoke-test result and the full-suite reproducibility limit.
-  Jacobian and the four-attempt case study do not explicitly list institutions in
+  OpenSciLang includes a table from its wave audit and no selected figures.
+  OpenSciLang, Jacobian and the four-attempt case study do not list institutions in
   the checked sources. The autonomous-research survey and MARS have partial
   institution coverage, labelled in the reader.
 

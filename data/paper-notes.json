@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-16",
+  "reviewed": "2026-12-19",
   "entries": {
     "https://doi.org/10.20944/preprints202603.1329.v1": {
       "name": "The AutoResearch Moment",
@@ -1311,6 +1311,38 @@
       "basis": "paper",
       "reviewed": "2026-09-12",
       "evolving": true
+    },
+    "https://github.com/Ephemeral6/OpenSciLang": {
+      "name": "OpenSciLang",
+      "kind": "benchmark",
+      "methods": [
+        "evaluation",
+        "tools"
+      ],
+      "zh": {
+        "problem": "智能体算出了正确的数值，怎样判断它是否找出了关键假设，或证明了结论对整个定义域成立？",
+        "method": "项目提供 10 份中英双语任务，从有限网格上的反例到文献复核。另有 79 个仅给出处和审读要求的开放任务。浏览器和本地 MCP 服务共用同一套结构化答案检查程序。",
+        "evaluation": "L2 至 L4 可核验数学证书，推导仍需独立评审。L5 检查报告结构及指定链接。开放审读没有自动评分，参考解公开，无法据此推断模型在未见题上的表现。"
+      },
+      "en": {
+        "problem": "An agent can return the right number while missing a crucial assumption. How can a reviewer test whether the conclusion holds across the stated domain?",
+        "method": "Ten bilingual tasks range from counterexamples on finite grids to paper audits. A separate collection gives agents 79 citations with instructions to choose a claim independently. The browser and local MCP tools share the structured answer checker.",
+        "evaluation": "Levels 2–4 check mathematical certificates and leave derivations for independent review. Level 5 checks report structure and listed links. Open audits have no automatic score. Public solutions limit conclusions about unseen problems."
+      },
+      "authors": [
+        "OpenSciLang contributors"
+      ],
+      "sourceTitle": "OpenSciLang",
+      "sources": [
+        "https://github.com/Ephemeral6/OpenSciLang/blob/804003d2a13bd6b8e1526856531a52bf13d52e2d/docs/research.md",
+        "https://github.com/Ephemeral6/OpenSciLang/blob/804003d2a13bd6b8e1526856531a52bf13d52e2d/docs/research-l23.md",
+        "https://github.com/Ephemeral6/OpenSciLang/blob/804003d2a13bd6b8e1526856531a52bf13d52e2d/casebook/METHOD.md",
+        "https://github.com/Ephemeral6/OpenSciLang/blob/804003d2a13bd6b8e1526856531a52bf13d52e2d/audits/layer/README.md#four-first-responses-to-a-fixed-design-problem",
+        "https://github.com/Ephemeral6/OpenSciLang/blob/804003d2a13bd6b8e1526856531a52bf13d52e2d/mcp/README.md"
+      ],
+      "basis": "project",
+      "reviewed": "2026-12-19",
+      "evolving": false
     },
     "https://arxiv.org/abs/2608.20318": {
       "name": "AI4AI-Bench",

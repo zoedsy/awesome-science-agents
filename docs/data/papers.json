@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-20",
   "repository": "https://github.com/zoedsy/awesome-science-agents",
   "papers": [
     {
@@ -403,6 +403,280 @@
             ],
             "visual": "Use the seven-axis figure as a comparison worksheet: locate a particular system on each dimension, then find evidence for those assignments in its paper. The shape is not a performance leaderboard, and strength on one dimension does not cancel a weakness on another.",
             "caveat": "This is a synthesis and design framework, not an experimental demonstration of a new model. Its classifications depend on the completeness of public reporting and its review period; judgments about an individual system still require the original study."
+          }
+        }
+      }
+    },
+    {
+      "id": "p-50e62103450a",
+      "title": "AION: Next-Generation Tasks and Practical Harness for Time Series",
+      "date": "2026-05",
+      "domain": "general",
+      "section": "Science General",
+      "links": {
+        "paper": "https://arxiv.org/abs/2605.25045",
+        "code": "https://github.com/ztxtech/aion",
+        "project": "https://ztxtech.github.io/aion/"
+      },
+      "name": "AION",
+      "kind": "research",
+      "methods": [
+        "multi-agent",
+        "tools",
+        "evaluation"
+      ],
+      "zh": {
+        "problem": "一份销量预测文件即使能通过格式检查，也可能用到了预测时还拿不到的数据。怎样让研究者看清智能体用了哪些信息、尝试了哪些方法，又为何结束实验？",
+        "method": "AION 把任务说明、工作区和验证接口放在一起。多个智能体分工解读时间约束、查找证据、比较预测方法，并在提交后复查实验记录。",
+        "evaluation": "作者在本地重建的 Store Sales 任务上比较了两次运行。AION 选出的最近一周销量中位数基线误差更低，但运行耗时也更长。单次对比无法分离额外时间和复核流程各自的作用。"
+      },
+      "en": {
+        "problem": "A sales forecast can pass a file check while using information unavailable at prediction time. How can researchers see which data an agent used, which alternatives it tried and why it stopped?",
+        "method": "AION pairs a task description with a workspace and a validation interface. Agents examine time constraints, gather evidence, compare forecasting methods and review the record after scoring.",
+        "evaluation": "In a local reconstruction of Store Sales, AION selected a recent-week median baseline and recorded a lower error over a longer run. One run per setup cannot separate the effect of review from the extra time spent."
+      },
+      "authors": [
+        "Tianxiang Zhan",
+        "Xiaobao Song",
+        "Tong Guan",
+        "Shirui Pan",
+        "Ming Jin"
+      ],
+      "sourceTitle": "AION: Next-Generation Tasks and Practical Harness for Time Series",
+      "sources": [
+        "https://arxiv.org/abs/2605.25045",
+        "https://arxiv.org/html/2605.25045v1",
+        "https://github.com/ztxtech/aion",
+        "https://ztxtech.github.io/aion/"
+      ],
+      "basis": "paper",
+      "reviewed": "2026-12-20",
+      "evolving": false,
+      "reading": {
+        "institutions": [
+          "Griffith University",
+          "Shenzhen University",
+          "Zhejiang University"
+        ],
+        "affiliationStatus": "verified",
+        "institutionSource": "https://arxiv.org/html/2605.25045v1",
+        "fullText": "https://arxiv.org/html/2605.25045v1",
+        "takeaways": {
+          "zh": [
+            "检查时间泄漏时，先列出每张输入表允许使用的日期范围。",
+            "这次实验中，AION 选中了简单的中位数基线。比较误差时也要看搜索和复核耗时。"
+          ],
+          "en": [
+            "Audit possible leakage against the dates permitted for each input table.",
+            "A simple median baseline won this comparison. Read its error alongside the time spent on search and review."
+          ]
+        },
+        "figures": [
+          {
+            "label": "Figure 12",
+            "images": [
+              "https://arxiv.org/html/2605.25045v1/img/generated/local_kaggle_process_timeline.png"
+            ],
+            "source": "https://arxiv.org/html/2605.25045v1#S4.F12",
+            "zh": "沿着两条时间线找到第一次提交。直接运行在打分后结束，AION 还要比较基线、检查实验产物，并完成最终复核。",
+            "en": "Find the first submission on each timeline. The direct run ends after scoring. AION continues through baseline comparison, inspection of the saved outputs and a final review.",
+            "sizes": [
+              [
+                3333,
+                2005
+              ]
+            ]
+          },
+          {
+            "label": "Figure 13",
+            "images": [
+              "https://arxiv.org/html/2605.25045v1/img/generated/local_kaggle_process_stats.png"
+            ],
+            "source": "https://arxiv.org/html/2605.25045v1#S4.F13",
+            "zh": "从左到右看各阶段的时间、操作量和产出。对照表 2 的总耗时，就能看到 AION 为分析和复核投入了多少额外工作。",
+            "en": "Read across from time per phase to operations and saved outputs. Compare the totals in Table 2 to see the cost of the additional analysis and review.",
+            "sizes": [
+              [
+                3728,
+                1475
+              ]
+            ]
+          }
+        ],
+        "tables": [
+          {
+            "label": "Table 2 · Local Store Sales runs / 本地销量预测实验",
+            "source": "https://arxiv.org/html/2605.25045v1#S4.T2",
+            "grid": [
+              [
+                {
+                  "text": "Measure",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Direct Build",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "Harnessed Aion",
+                  "colspan": 1,
+                  "rowspan": 1
+                }
+              ],
+              [
+                {
+                  "text": "Final submission RMSLE",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "1.6811",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "0.4352",
+                  "colspan": 1,
+                  "rowspan": 1
+                }
+              ],
+              [
+                {
+                  "text": "Tracked runtime (min)",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "4.5",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "47.9",
+                  "colspan": 1,
+                  "rowspan": 1
+                }
+              ],
+              [
+                {
+                  "text": "Unique tools",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "5",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "6",
+                  "colspan": 1,
+                  "rowspan": 1
+                }
+              ],
+              [
+                {
+                  "text": "Touched files",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "3",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "9",
+                  "colspan": 1,
+                  "rowspan": 1
+                }
+              ],
+              [
+                {
+                  "text": "Review blocks",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "0",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "3",
+                  "colspan": 1,
+                  "rowspan": 1
+                }
+              ],
+              [
+                {
+                  "text": "Critique rounds",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "0",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "3",
+                  "colspan": 1,
+                  "rowspan": 1
+                }
+              ],
+              [
+                {
+                  "text": "Figures produced",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "0",
+                  "colspan": 1,
+                  "rowspan": 1
+                },
+                {
+                  "text": "3",
+                  "colspan": 1,
+                  "rowspan": 1
+                }
+              ]
+            ],
+            "zh": "第一行是最终提交的均方根对数误差（RMSLE），越低越好。第二行以分钟计时。其余各行记录两次运行的操作、复核和产出数量。",
+            "en": "Lower root mean squared logarithmic error (RMSLE) indicates a better final forecast. The next row gives runtime in minutes. The remaining rows count actions, reviews and outputs."
+          }
+        ],
+        "guide": {
+          "zh": {
+            "context": "假设今天是 2017 年 7 月 30 日，要预测接下来 16 天的门店销量。作者从 Kaggle Store Sales 数据中选取 1 至 5 号门店的全部商品类别，把预测窗口提前到 7 月 31 日至 8 月 15 日，留出 2,640 行已知答案供本地评分。",
+            "steps": [
+              "先核对每张表的可用日期。训练集和交易记录截止到 7 月 30 日，任务允许查看预测期的油价和节假日信息。复查时要按各表的规则判断是否泄漏了未来信息。",
+              "再看两种运行方式如何选择预测方法。OpenCode 直接运行时采用了 LightGBM。AION 还比较了最近一周的中位数、上周同一星期几的销量和简单指数平滑。",
+              "将预测文件交给本地服务器评分，随后检查运行记录。AION 要求时间约束审核和最终复核都通过后，才能结束任务。"
+            ],
+            "evidence": [
+              "两次运行使用相同的 qwen3.6-plus 模型、任务文件和本地服务器。直接运行的最终 RMSLE 为 1.6811，AION 选用最近一周的中位数，得到 0.4352。这里比较的是两次运行各自选出的最终方案。",
+              "直接运行在 4.5 分钟内完成了一次提交，没有复核记录。AION 耗时 47.9 分钟，记录了 3 次暂停复核和 3 轮评议，还生成了 3 张图供检查。"
+            ],
+            "visual": "先在图 12 找到两次运行分别在何时停止，再用图 13 查看额外时间花在了哪些阶段。最后把表 2 的误差和耗时两行放在一起读。",
+            "caveat": "这是本地重建任务的两次运行，分数仅适用于该时间窗口和门店子集。两组用时不同，所选预测方法也不同，无法据此推断相同计算预算下的表现或在 Kaggle 官方榜单上的排名。"
+          },
+          "en": {
+            "context": "Imagine forecasting store sales for the next 16 days on July 30, 2017. The authors kept every product family in stores 1–5 from Kaggle Store Sales. They moved the forecast window to July 31 through August 15 so a local server could score 2,640 hidden rows with known outcomes.",
+            "steps": [
+              "Check each file against its own cutoff. Training and transaction records stop on July 30. The task permits oil prices and holiday information through the forecast window. These rules determine which inputs would leak future information.",
+              "Trace the choice of forecast. OpenCode in Direct Build mode pursued LightGBM. AION also considered the recent-week median, sales on the same weekday a week earlier and simple exponential smoothing.",
+              "Submit the forecast file for local scoring and examine the trace. AION requires clearance from both the Temporal Governor and the Final Reviewer before the run can finish."
+            ],
+            "evidence": [
+              "Both runs used qwen3.6-plus, the same task file and the same local server. Direct Build recorded a final RMSLE of 1.6811. AION selected the recent-week median and scored 0.4352. Each score reflects the strategy that run selected.",
+              "Direct Build made one submission in 4.5 minutes with no recorded review. AION took 47.9 minutes, logged three review blocks and three critique rounds, and produced three figures for inspection."
+            ],
+            "visual": "Locate each stopping point in Figure 12. Use Figure 13 to identify the phases that took extra time, then read the error and runtime rows together in Table 2.",
+            "caveat": "The two runs cover one local window and a subset of stores. Both runtime and forecasting strategy differed. The results leave performance at equal compute budgets and on the official Kaggle leaderboard open."
           }
         }
       }

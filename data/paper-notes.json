@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-20",
   "entries": {
     "https://doi.org/10.20944/preprints202603.1329.v1": {
       "name": "The AutoResearch Moment",
@@ -251,6 +251,42 @@
       ],
       "basis": "paper",
       "reviewed": "2026-09-12",
+      "evolving": false
+    },
+    "https://arxiv.org/abs/2605.25045": {
+      "name": "AION",
+      "kind": "research",
+      "methods": [
+        "multi-agent",
+        "tools",
+        "evaluation"
+      ],
+      "zh": {
+        "problem": "一份销量预测文件即使能通过格式检查，也可能用到了预测时还拿不到的数据。怎样让研究者看清智能体用了哪些信息、尝试了哪些方法，又为何结束实验？",
+        "method": "AION 把任务说明、工作区和验证接口放在一起。多个智能体分工解读时间约束、查找证据、比较预测方法，并在提交后复查实验记录。",
+        "evaluation": "作者在本地重建的 Store Sales 任务上比较了两次运行。AION 选出的最近一周销量中位数基线误差更低，但运行耗时也更长。单次对比无法分离额外时间和复核流程各自的作用。"
+      },
+      "en": {
+        "problem": "A sales forecast can pass a file check while using information unavailable at prediction time. How can researchers see which data an agent used, which alternatives it tried and why it stopped?",
+        "method": "AION pairs a task description with a workspace and a validation interface. Agents examine time constraints, gather evidence, compare forecasting methods and review the record after scoring.",
+        "evaluation": "In a local reconstruction of Store Sales, AION selected a recent-week median baseline and recorded a lower error over a longer run. One run per setup cannot separate the effect of review from the extra time spent."
+      },
+      "authors": [
+        "Tianxiang Zhan",
+        "Xiaobao Song",
+        "Tong Guan",
+        "Shirui Pan",
+        "Ming Jin"
+      ],
+      "sourceTitle": "AION: Next-Generation Tasks and Practical Harness for Time Series",
+      "sources": [
+        "https://arxiv.org/abs/2605.25045",
+        "https://arxiv.org/html/2605.25045v1",
+        "https://github.com/ztxtech/aion",
+        "https://ztxtech.github.io/aion/"
+      ],
+      "basis": "paper",
+      "reviewed": "2026-12-20",
       "evolving": false
     },
     "https://arxiv.org/abs/2601.03315": {
